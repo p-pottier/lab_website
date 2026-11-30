@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "total": 738,
  "countries": 59,
  "institutions": 273,
@@ -1431,9 +1431,9 @@
    "lon": -113.46871
   },
   {
-   "name": "Timothy Clark",
+   "name": "Timothy D Clark",
    "orcid": "https://orcid.org/0000-0001-8738-3347",
-   "openalex": "https://openalex.org/A5125677973",
+   "openalex": "https://openalex.org/A5127553354",
    "works": 2,
    "lastYear": 2026,
    "institution": "Deakin University",
@@ -3240,7 +3240,7 @@
   {
    "name": "David B. Roy",
    "orcid": "https://orcid.org/0000-0002-5147-0331",
-   "openalex": null,
+   "openalex": "https://openalex.org/A5042521367",
    "works": 1,
    "lastYear": 2026,
    "institution": "University of Exeter",
@@ -3628,9 +3628,9 @@
    "lon": 0.11667
   },
   {
-   "name": "Eirik Åsheim",
-   "orcid": null,
-   "openalex": "https://openalex.org/A5151801279",
+   "name": "Eirik R. Åsheim",
+   "orcid": "https://orcid.org/0000-0002-8171-9732",
+   "openalex": "https://openalex.org/A5016245321",
    "works": 1,
    "lastYear": 2026,
    "institution": "Trent University",
@@ -5149,19 +5149,6 @@
    "lon": null
   },
   {
-   "name": "Jeremy Cohen",
-   "orcid": "https://orcid.org/0000-0001-9611-9150",
-   "openalex": "https://openalex.org/A5128697180",
-   "works": 1,
-   "lastYear": 2026,
-   "institution": "Rutgers, The State University of New Jersey",
-   "city": "New Brunswick",
-   "country": "United States",
-   "countryCode": "US",
-   "lat": 40.48622,
-   "lon": -74.45182
-  },
-  {
    "name": "Jérémy De Bonville",
    "orcid": "https://orcid.org/0000-0002-6072-1833",
    "openalex": "https://openalex.org/A5055070112",
@@ -5173,6 +5160,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Jeremy M. Cohen",
+   "orcid": "https://orcid.org/0000-0001-9611-9150",
+   "openalex": "https://openalex.org/A5045602451",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Rutgers, The State University of New Jersey",
+   "city": "New Brunswick",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 40.48622,
+   "lon": -74.45182
   },
   {
    "name": "Jerome L. Wiedmann",
@@ -8661,7 +8661,7 @@
   {
    "name": "Sidney Martin",
    "orcid": "https://orcid.org/0009-0000-8623-6126",
-   "openalex": "https://openalex.org/A5133555186",
+   "openalex": "https://openalex.org/A5111558366",
    "works": 1,
    "lastYear": 2026,
    "institution": "University of Alberta",
