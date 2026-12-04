@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sources": [
   "ORCID",
   "Crossref",
   "OpenAlex"
  ],
  "orcid": "0000-0003-2106-6597",
- "citations": 2335,
+ "citations": 2341,
  "hIndex": 22,
  "i10Index": 30,
- "works": 51,
+ "works": 50,
  "articles": 42,
- "preprints": 9,
- "firstAuthor": 12,
+ "preprints": 8,
+ "firstAuthor": 11,
  "coAuthors": 738,
  "countries": 59,
  "citationsByYear": [
@@ -34,7 +34,7 @@
   },
   {
    "year": 2024,
-   "cited_by_count": 440
+   "cited_by_count": 442
   },
   {
    "year": 2025,
@@ -42,7 +42,7 @@
   },
   {
    "year": 2026,
-   "cited_by_count": 943
+   "cited_by_count": 947
   }
  ]
 }
