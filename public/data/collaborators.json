@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "total": 738,
  "countries": 59,
  "institutions": 272,
@@ -344,12 +344,12 @@
    "openalex": "https://openalex.org/A5084563017",
    "works": 4,
    "lastYear": 2026,
-   "institution": "University of Leeds",
-   "city": "Leeds",
+   "institution": "University of Exeter",
+   "city": "Exeter",
    "country": "United Kingdom",
    "countryCode": "GB",
-   "lat": 53.79648,
-   "lon": -1.54785
+   "lat": 50.72359848022461,
+   "lon": -3.527509927749634
   },
   {
    "name": "Zara‐Louise Cowan",
