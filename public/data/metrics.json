@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sources": [
   "ORCID",
   "Crossref",
@@ -14,7 +14,7 @@
  "preprints": 8,
  "firstAuthor": 11,
  "coAuthors": 738,
- "countries": 59,
+ "countries": 60,
  "citationsByYear": [
   {
    "year": 2020,
@@ -30,11 +30,11 @@
   },
   {
    "year": 2023,
-   "cited_by_count": 204
+   "cited_by_count": 203
   },
   {
    "year": 2024,
-   "cited_by_count": 443
+   "cited_by_count": 430
   },
   {
    "year": 2025,
@@ -42,7 +42,7 @@
   },
   {
    "year": 2026,
-   "cited_by_count": 964
+   "cited_by_count": 970
   }
  ]
 }
