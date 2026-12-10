@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "total": 738,
  "countries": 60,
  "institutions": 274,
@@ -1224,7 +1224,7 @@
    "lon": 145.11901
   },
   {
-   "name": "Matthew D. Taylor",
+   "name": "Matthew David Taylor",
    "orcid": "https://orcid.org/0000-0002-1519-9521",
    "openalex": "https://openalex.org/A5073348227",
    "works": 2,
