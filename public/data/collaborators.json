@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-10",
- "total": 738,
+ "updated": "2026-12-11",
+ "total": 755,
  "countries": 60,
- "institutions": 274,
+ "institutions": 281,
  "byCountry": {
   "Japan": 8,
   "Poland": 6,
-  "Australia": 118,
+  "Australia": 119,
   "Germany": 37,
-  "Canada": 32,
   "France": 14,
-  "Sweden": 35,
-  "United Kingdom": 48,
+  "Sweden": 36,
+  "Canada": 33,
+  "United Kingdom": 47,
   "Mexico": 5,
-  "United States": 61,
+  "United States": 68,
+  "Norway": 6,
   "Portugal": 5,
   "Switzerland": 10,
   "Croatia": 2,
@@ -21,12 +22,11 @@
   "New Zealand": 3,
   "Belgium": 3,
   "Finland": 8,
-  "The Netherlands": 7,
+  "The Netherlands": 9,
   "South Africa": 5,
   "Hungary": 2,
   "Spain": 6,
   "Denmark": 3,
-  "Norway": 6,
   "Netherlands": 3,
   "Czechia": 3,
   "Iran": 4,
@@ -51,7 +51,7 @@
   "Ireland": 2,
   "Philippines": 2,
   "Slovenia": 2,
-  "India": 3,
+  "India": 4,
   "Luxembourg": 3,
   "Latvia": 1,
   "Argentina": 1,
@@ -109,7 +109,7 @@
    "name": "Samantha Burke",
    "orcid": "https://orcid.org/0000-0001-6902-974X",
    "openalex": "https://openalex.org/A5022410213",
-   "works": 16,
+   "works": 17,
    "lastYear": 2026,
    "institution": "UNSW Sydney",
    "city": "Sydney",
@@ -122,7 +122,7 @@
    "name": "Daniel W. A. Noble",
    "orcid": "https://orcid.org/0000-0001-9460-8743",
    "openalex": "https://openalex.org/A5028073300",
-   "works": 11,
+   "works": 12,
    "lastYear": 2026,
    "institution": "Australian National University",
    "city": "Canberra",
@@ -249,6 +249,32 @@
    "lon": 151.20732
   },
   {
+   "name": "Matthieu Paquet",
+   "orcid": "https://orcid.org/0000-0003-1182-2299",
+   "openalex": "https://openalex.org/A5038632134",
+   "works": 5,
+   "lastYear": 2026,
+   "institution": "Centre National de la Recherche Scientifique",
+   "city": "Paris",
+   "country": "France",
+   "countryCode": "FR",
+   "lat": 48.85341,
+   "lon": 2.3488
+  },
+  {
+   "name": "Michael G. Bertram",
+   "orcid": "https://orcid.org/0000-0001-5320-8444",
+   "openalex": "https://openalex.org/A5083347007",
+   "works": 5,
+   "lastYear": 2026,
+   "institution": "Swedish University of Agricultural Sciences",
+   "city": "Uppsala",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 59.85882,
+   "lon": 17.63889
+  },
+  {
    "name": "Nicholas C. Wu",
    "orcid": "https://orcid.org/0000-0002-7130-1279",
    "openalex": "https://openalex.org/A5014863243",
@@ -299,32 +325,6 @@
    "countryCode": "AU",
    "lat": -33.86785,
    "lon": 151.20732
-  },
-  {
-   "name": "Matthieu Paquet",
-   "orcid": "https://orcid.org/0000-0003-1182-2299",
-   "openalex": "https://openalex.org/A5038632134",
-   "works": 4,
-   "lastYear": 2025,
-   "institution": "Centre National de la Recherche Scientifique",
-   "city": "Paris",
-   "country": "France",
-   "countryCode": "FR",
-   "lat": 48.85341,
-   "lon": 2.3488
-  },
-  {
-   "name": "Michael G. Bertram",
-   "orcid": "https://orcid.org/0000-0001-5320-8444",
-   "openalex": "https://openalex.org/A5083347007",
-   "works": 4,
-   "lastYear": 2025,
-   "institution": "Swedish University of Agricultural Sciences",
-   "city": "Uppsala",
-   "country": "Sweden",
-   "countryCode": "SE",
-   "lat": 59.85882,
-   "lon": 17.63889
   },
   {
    "name": "Rachel Rui Ying Oh",
@@ -383,7 +383,7 @@
    "orcid": "https://orcid.org/0000-0002-2886-0649",
    "openalex": "https://openalex.org/A5040342843",
    "works": 3,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "Bielefeld University",
    "city": "Bielefeld",
    "country": "Germany",
@@ -444,6 +444,19 @@
    "lon": -77.03637
   },
   {
+   "name": "Edward R. Ivimey‐Cook",
+   "orcid": "https://orcid.org/0000-0003-4910-0443",
+   "openalex": "https://openalex.org/A5075197560",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "University of Glasgow",
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "lat": 55.86515,
+   "lon": -4.25763
+  },
+  {
    "name": "Elina Takola",
    "orcid": "https://orcid.org/0000-0003-1268-5513",
    "openalex": "https://openalex.org/A5008557136",
@@ -474,7 +487,7 @@
    "orcid": "https://orcid.org/0000-0002-6585-538X",
    "openalex": "https://openalex.org/A5002465189",
    "works": 3,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "The University of Melbourne",
    "city": "Melbourne",
    "country": "Australia",
@@ -509,6 +522,19 @@
    "lon": -75.69812
   },
   {
+   "name": "Ineta Kačergytė",
+   "orcid": "https://orcid.org/0000-0003-4756-8253",
+   "openalex": "https://openalex.org/A5068254853",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "Swedish University of Agricultural Sciences",
+   "city": "Uppsala",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 59.85882,
+   "lon": 17.63889
+  },
+  {
    "name": "Jack A. Brand",
    "orcid": "https://orcid.org/0000-0003-3312-941X",
    "openalex": "https://openalex.org/A5047614182",
@@ -520,6 +546,19 @@
    "countryCode": "SE",
    "lat": 59.85882,
    "lon": 17.63889
+  },
+  {
+   "name": "Joel L. Pick",
+   "orcid": "https://orcid.org/0000-0002-6295-3742",
+   "openalex": "https://openalex.org/A5043862303",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "University of Edinburgh",
+   "city": "Edinburgh",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "lat": 55.95206,
+   "lon": -3.19648
   },
   {
    "name": "Lisa E. Schwanz",
@@ -546,6 +585,19 @@
    "countryCode": "DE",
    "lat": 49.94782,
    "lon": 11.57893
+  },
+  {
+   "name": "Matthew J. Grainger",
+   "orcid": "https://orcid.org/0000-0001-8426-6495",
+   "openalex": "https://openalex.org/A5078807791",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "Norwegian Institute for Nature Research",
+   "city": "Trondheim",
+   "country": "Norway",
+   "countryCode": "NO",
+   "lat": 63.43048858642578,
+   "lon": 10.395059585571289
   },
   {
    "name": "Pedro Simões",
@@ -630,7 +682,7 @@
    "orcid": "https://orcid.org/0000-0003-2910-8085",
    "openalex": "https://openalex.org/A5081669419",
    "works": 2,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "Ruđer Bošković Institute",
    "city": "Zagreb",
    "country": "Croatia",
@@ -708,7 +760,7 @@
    "orcid": "https://orcid.org/0000-0002-0693-7211",
    "openalex": "https://openalex.org/A5076254090",
    "works": 2,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "Université du Québec à Montréal",
    "city": "Montreal",
    "country": "Canada",
@@ -754,32 +806,6 @@
    "countryCode": "NZ",
    "lat": -36.84853,
    "lon": 174.76349
-  },
-  {
-   "name": "David P. Wilkinson",
-   "orcid": "https://orcid.org/0000-0002-9560-6499",
-   "openalex": "https://openalex.org/A5078476590",
-   "works": 2,
-   "lastYear": 2023,
-   "institution": "The University of Melbourne",
-   "city": "Melbourne",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.814,
-   "lon": 144.96332
-  },
-  {
-   "name": "Edward R. Ivimey‐Cook",
-   "orcid": "https://orcid.org/0000-0003-4910-0443",
-   "openalex": "https://openalex.org/A5075197560",
-   "works": 2,
-   "lastYear": 2025,
-   "institution": "University of Glasgow",
-   "city": "Glasgow",
-   "country": "United Kingdom",
-   "countryCode": "GB",
-   "lat": 55.86515,
-   "lon": -4.25763
   },
   {
    "name": "Elena Tamarit",
@@ -834,6 +860,19 @@
    "lon": 13.19321
   },
   {
+   "name": "Esteban Fernández‐Juricic",
+   "orcid": "https://orcid.org/0000-0001-5290-8078",
+   "openalex": "https://openalex.org/A5074946782",
+   "works": 2,
+   "lastYear": 2026,
+   "institution": "Purdue University West Lafayette",
+   "city": "West Lafayette",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 40.42587,
+   "lon": -86.90807
+  },
+  {
    "name": "Eva Schultner",
    "orcid": "https://orcid.org/0000-0002-5069-9732",
    "openalex": "https://openalex.org/A5023854033",
@@ -858,19 +897,6 @@
    "countryCode": "CA",
    "lat": 45.41117,
    "lon": -75.69812
-  },
-  {
-   "name": "Fiona M. Fidler",
-   "orcid": "https://orcid.org/0000-0002-2700-2562",
-   "openalex": "https://openalex.org/A5006406097",
-   "works": 2,
-   "lastYear": 2025,
-   "institution": "The University of Melbourne",
-   "city": "Melbourne",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.814,
-   "lon": 144.96332
   },
   {
    "name": "Fredrik Jutfelt",
@@ -910,19 +936,6 @@
    "countryCode": "GB",
    "lat": 53.22683,
    "lon": -0.53792
-  },
-  {
-   "name": "Ineta Kačergytė",
-   "orcid": "https://orcid.org/0000-0003-4756-8253",
-   "openalex": "https://openalex.org/A5068254853",
-   "works": 2,
-   "lastYear": 2025,
-   "institution": "Swedish University of Agricultural Sciences",
-   "city": "Uppsala",
-   "country": "Sweden",
-   "countryCode": "SE",
-   "lat": 59.85882,
-   "lon": 17.63889
   },
   {
    "name": "Ivan G. Cadonic",
@@ -1001,19 +1014,6 @@
    "countryCode": "PL",
    "lat": 50.06143,
    "lon": 19.93658
-  },
-  {
-   "name": "Joel L. Pick",
-   "orcid": "https://orcid.org/0000-0002-6295-3742",
-   "openalex": "https://openalex.org/A5043862303",
-   "works": 2,
-   "lastYear": 2025,
-   "institution": "University of Edinburgh",
-   "city": "Edinburgh",
-   "country": "United Kingdom",
-   "countryCode": "GB",
-   "lat": 55.95206,
-   "lon": -3.19648
   },
   {
    "name": "John S. Terblanche",
@@ -1198,6 +1198,19 @@
    "lon": 1.29834
   },
   {
+   "name": "Marija Purgar",
+   "orcid": "https://orcid.org/0000-0002-7192-1486",
+   "openalex": "https://openalex.org/A5026442425",
+   "works": 2,
+   "lastYear": 2026,
+   "institution": "Ruđer Bošković Institute",
+   "city": "Zagreb",
+   "country": "Croatia",
+   "countryCode": "HR",
+   "lat": 45.81444,
+   "lon": 15.97798
+  },
+  {
    "name": "Marlène Goubault",
    "orcid": "https://orcid.org/0000-0002-9452-7668",
    "openalex": "https://openalex.org/A5013879478",
@@ -1237,19 +1250,6 @@
    "lon": 153.02809
   },
   {
-   "name": "Matthew J. Grainger",
-   "orcid": "https://orcid.org/0000-0001-8426-6495",
-   "openalex": "https://openalex.org/A5078807791",
-   "works": 2,
-   "lastYear": 2025,
-   "institution": "Norwegian Institute for Nature Research",
-   "city": "Trondheim",
-   "country": "Norway",
-   "countryCode": "NO",
-   "lat": 63.43048858642578,
-   "lon": 10.395059585571289
-  },
-  {
    "name": "Melissah Rowe",
    "orcid": "https://orcid.org/0000-0001-9747-041X",
    "openalex": "https://openalex.org/A5050364333",
@@ -1274,6 +1274,19 @@
    "countryCode": "IT",
    "lat": 45.40797,
    "lon": 11.88586
+  },
+  {
+   "name": "Natalie E. van Dis",
+   "orcid": "https://orcid.org/0000-0002-9934-6751",
+   "openalex": "https://openalex.org/A5000919955",
+   "works": 2,
+   "lastYear": 2026,
+   "institution": "University of Helsinki",
+   "city": "Helsinki",
+   "country": "Finland",
+   "countryCode": "FI",
+   "lat": 60.16952,
+   "lon": 24.93545
   },
   {
    "name": "Natalie Pilakouta",
@@ -1406,6 +1419,19 @@
    "lon": -2.59665
   },
   {
+   "name": "Stefan J. G. Vriend",
+   "orcid": "https://orcid.org/0000-0002-9006-5988",
+   "openalex": "https://openalex.org/A5008618581",
+   "works": 2,
+   "lastYear": 2026,
+   "institution": "Netherlands Institute of Ecology",
+   "city": "Wageningen",
+   "country": "Netherlands",
+   "countryCode": "NL",
+   "lat": 51.970001220703125,
+   "lon": 5.666669845581055
+  },
+  {
    "name": "Stefan Lüpold",
    "orcid": "https://orcid.org/0000-0002-5069-1992",
    "openalex": "https://openalex.org/A5006635609",
@@ -1449,7 +1475,7 @@
    "orcid": "https://orcid.org/0000-0003-2995-5284",
    "openalex": "https://openalex.org/A5159368465",
    "works": 2,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "Whitman College",
    "city": "Walla Walla",
    "country": "United States",
@@ -1614,6 +1640,19 @@
    "lon": null
   },
   {
+   "name": "Aidan Tan",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5153132852",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "The University of Sydney",
+   "city": "Sydney",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -33.86785,
+   "lon": 151.20732
+  },
+  {
    "name": "Akihiro Nakamura",
    "orcid": "https://orcid.org/0000-0001-7349-5102",
    "openalex": "https://openalex.org/A5059443458",
@@ -1716,6 +1755,19 @@
    "countryCode": "US",
    "lat": 29.95465,
    "lon": -90.07507
+  },
+  {
+   "name": "Alexa Fredston",
+   "orcid": "https://orcid.org/0000-0002-5449-7054",
+   "openalex": "https://openalex.org/A5065446920",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of California, Santa Cruz",
+   "city": "Santa Cruz",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 36.97412,
+   "lon": -122.0308
   },
   {
    "name": "Alexander D. Elsy",
@@ -2407,6 +2459,19 @@
    "lon": 116.39723
   },
   {
+   "name": "Bawan Amin",
+   "orcid": "https://orcid.org/0000-0001-5371-585X",
+   "openalex": "https://openalex.org/A5084065456",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Utrecht University",
+   "city": "Utrecht",
+   "country": "The Netherlands",
+   "countryCode": "NL",
+   "lat": 52.09083,
+   "lon": 5.12222
+  },
+  {
    "name": "Belinda van Heerwaarden",
    "orcid": "https://orcid.org/0000-0003-2435-2900",
    "openalex": "https://openalex.org/A5034541666",
@@ -2554,13 +2619,13 @@
    "orcid": "https://orcid.org/0000-0003-0236-6906",
    "openalex": "https://openalex.org/A5079290857",
    "works": 1,
-   "lastYear": 2021,
-   "institution": "The University of Melbourne",
-   "city": "Melbourne",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.814,
-   "lon": 144.96332
+   "lastYear": 2026,
+   "institution": "University of Georgia",
+   "city": "Athens",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 33.96095,
+   "lon": -83.37794
   },
   {
    "name": "Brian C. Verrelli",
@@ -2587,6 +2652,19 @@
    "countryCode": "CA",
    "lat": 45.50884,
    "lon": -73.58781
+  },
+  {
+   "name": "Brooke L. Long-Fox",
+   "orcid": "https://orcid.org/0000-0002-2718-647X",
+   "openalex": "https://openalex.org/A5010726500",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Phoenix Bioinformatics",
+   "city": "Fremont",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 37.54781723022461,
+   "lon": -121.98856353759766
   },
   {
    "name": "Bruno Eleres Soares",
@@ -2886,6 +2964,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Christian John",
+   "orcid": "https://orcid.org/0000-0002-6249-040X",
+   "openalex": "https://openalex.org/A5035623174",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Michigan Technological University",
+   "city": "Houghton",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 47.12186813354492,
+   "lon": -88.56900787353516
   },
   {
    "name": "Christina Prokopenko",
@@ -3239,6 +3330,19 @@
    "lon": null
   },
   {
+   "name": "David Angelini",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5159016392",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Colby College",
+   "city": "Waterville",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 44.55201,
+   "lon": -69.63171
+  },
+  {
    "name": "David B. Roy",
    "orcid": "https://orcid.org/0000-0002-5147-0331",
    "openalex": "https://openalex.org/A5042521367",
@@ -3263,19 +3367,6 @@
    "countryCode": "US",
    "lat": 37.33938980102539,
    "lon": -121.89495849609375
-  },
-  {
-   "name": "David H. Duncan",
-   "orcid": "https://orcid.org/0000-0003-4411-8214",
-   "openalex": "https://openalex.org/A5015512845",
-   "works": 1,
-   "lastYear": 2021,
-   "institution": "The University of Melbourne",
-   "city": "Melbourne",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.814,
-   "lon": 144.96332
   },
   {
    "name": "David J. Pascall",
@@ -3328,6 +3419,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "David P. Wilkinson",
+   "orcid": "https://orcid.org/0000-0002-9560-6499",
+   "openalex": "https://openalex.org/A5078476590",
+   "works": 1,
+   "lastYear": 2023,
+   "institution": "The University of Melbourne",
+   "city": "Melbourne",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -37.814,
+   "lon": 144.96332
   },
   {
    "name": "David William Wolfson",
@@ -3902,19 +4006,6 @@
    "lon": null
   },
   {
-   "name": "Esteban Fernández‐Juricic",
-   "orcid": "https://orcid.org/0000-0001-5290-8078",
-   "openalex": "https://openalex.org/A5074946782",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "Purdue University West Lafayette",
-   "city": "West Lafayette",
-   "country": "United States",
-   "countryCode": "US",
-   "lat": 40.42587,
-   "lon": -86.90807
-  },
-  {
    "name": "Estefany Carolíne Guevara-Molina",
    "orcid": "https://orcid.org/0000-0003-4245-9058",
    "openalex": "https://openalex.org/A5018738696",
@@ -4149,6 +4240,19 @@
    "lon": null
   },
   {
+   "name": "Fiona M. Fidler",
+   "orcid": "https://orcid.org/0000-0002-2700-2562",
+   "openalex": "https://openalex.org/A5006406097",
+   "works": 1,
+   "lastYear": 2025,
+   "institution": "The University of Melbourne",
+   "city": "Melbourne",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -37.814,
+   "lon": 144.96332
+  },
+  {
    "name": "Flemming T. Dahlke",
    "orcid": "https://orcid.org/0000-0003-0095-2362",
    "openalex": "https://openalex.org/A5003566299",
@@ -4284,6 +4388,19 @@
    "openalex": null,
    "works": 1,
    "lastYear": 2025,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "name": "Friederike Hillemann",
+   "orcid": "https://orcid.org/0000-0002-8992-0676",
+   "openalex": "https://openalex.org/A5091316096",
+   "works": 1,
+   "lastYear": 2026,
    "institution": null,
    "city": null,
    "country": null,
@@ -4591,6 +4708,19 @@
    "lon": 126.9784
   },
   {
+   "name": "Hannah L. Dugdale",
+   "orcid": "https://orcid.org/0000-0001-8769-0099",
+   "openalex": "https://openalex.org/A5027457367",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of Groningen",
+   "city": "Groningen",
+   "country": "The Netherlands",
+   "countryCode": "NL",
+   "lat": 53.21917,
+   "lon": 6.56667
+  },
+  {
    "name": "Hannah S. Fraser",
    "orcid": "https://orcid.org/0000-0003-2443-4463",
    "openalex": "https://openalex.org/A5089837795",
@@ -4778,6 +4908,19 @@
    "openalex": "https://openalex.org/A5097763729",
    "works": 1,
    "lastYear": 2025,
+   "institution": "Lund University",
+   "city": "Lund",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 55.70584,
+   "lon": 13.19321
+  },
+  {
+   "name": "Ian Moodie",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5099113093",
+   "works": 1,
+   "lastYear": 2026,
    "institution": "Lund University",
    "city": "Lund",
    "country": "Sweden",
@@ -5644,6 +5787,19 @@
    "lon": null
   },
   {
+   "name": "Juliette Tariel-Adam",
+   "orcid": "https://orcid.org/0000-0003-1552-4088",
+   "openalex": "https://openalex.org/A5075134458",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Macquarie University",
+   "city": "Sydney",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -33.86785,
+   "lon": 151.20732
+  },
+  {
    "name": "Júlio M.G. Segovia",
    "orcid": "https://orcid.org/0000-0002-6914-012X",
    "openalex": "https://openalex.org/A5011640550",
@@ -5694,6 +5850,19 @@
    "countryCode": "US",
    "lat": 41.48038,
    "lon": -71.52256
+  },
+  {
+   "name": "Kaija Gahm",
+   "orcid": "https://orcid.org/0000-0002-4612-4426",
+   "openalex": "https://openalex.org/A5065704402",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of California, Los Angeles",
+   "city": "Los Angeles",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 34.05223,
+   "lon": -118.24368
   },
   {
    "name": "Kaitlin Stack Whitney",
@@ -6177,6 +6346,19 @@
    "lon": null
   },
   {
+   "name": "Lewis Bartlett",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5159349787",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
    "name": "Lionel L’Hoste",
    "orcid": "https://orcid.org/0000-0003-0239-9468",
    "openalex": "https://openalex.org/A5042972205",
@@ -6428,13 +6610,13 @@
    "orcid": "https://orcid.org/0000-0002-3242-5981",
    "openalex": "https://openalex.org/A5063832356",
    "works": 1,
-   "lastYear": 2021,
-   "institution": "University of Oxford",
-   "city": "Oxford",
-   "country": "United Kingdom",
-   "countryCode": "GB",
-   "lat": 51.75222,
-   "lon": -1.25596
+   "lastYear": 2026,
+   "institution": "National Centre for Biological Sciences",
+   "city": "Bengaluru",
+   "country": "India",
+   "countryCode": "IN",
+   "lat": 12.97194,
+   "lon": 77.59369
   },
   {
    "name": "Manuela S. Santana",
@@ -6578,19 +6760,6 @@
    "countryCode": "AU",
    "lat": -33.86785,
    "lon": 151.20732
-  },
-  {
-   "name": "Marija Purgar",
-   "orcid": "https://orcid.org/0000-0002-7192-1486",
-   "openalex": "https://openalex.org/A5026442425",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "Ruđer Bošković Institute",
-   "city": "Zagreb",
-   "country": "Croatia",
-   "countryCode": "HR",
-   "lat": 45.81444,
-   "lon": 15.97798
   },
   {
    "name": "Marina Corella Tor",
@@ -7230,19 +7399,6 @@
    "lon": 174.76349
   },
   {
-   "name": "Natalie E. van Dis",
-   "orcid": "https://orcid.org/0000-0002-9934-6751",
-   "openalex": "https://openalex.org/A5000919955",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "University of Helsinki",
-   "city": "Helsinki",
-   "country": "Finland",
-   "countryCode": "FI",
-   "lat": 60.16952,
-   "lon": 24.93545
-  },
-  {
    "name": "Natalie M. Claunch",
    "orcid": "https://orcid.org/0000-0003-3144-4192",
    "openalex": "https://openalex.org/A5063188779",
@@ -7274,6 +7430,19 @@
    "openalex": null,
    "works": 1,
    "lastYear": 2025,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
+   "name": "Natasha Gownaris",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5159339009",
+   "works": 1,
+   "lastYear": 2026,
    "institution": null,
    "city": null,
    "country": null,
@@ -7462,6 +7631,19 @@
    "countryCode": "DE",
    "lat": 49.59099,
    "lon": 11.00783
+  },
+  {
+   "name": "Oakleigh Wilson",
+   "orcid": "https://orcid.org/0009-0004-9082-3664",
+   "openalex": "https://openalex.org/A5071498917",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of the Sunshine Coast",
+   "city": "Sunshine Coast",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -26.65682,
+   "lon": 153.07955
   },
   {
    "name": "Olga Tzortzakaki",
@@ -8205,6 +8387,19 @@
    "lon": null
   },
   {
+   "name": "Rose O'Dea",
+   "orcid": null,
+   "openalex": null,
+   "works": 1,
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
    "name": "Ross MacLeod",
    "orcid": "https://orcid.org/0000-0001-5508-0202",
    "openalex": null,
@@ -8216,6 +8411,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Ruby Krasnow",
+   "orcid": "https://orcid.org/0009-0007-0531-8420",
+   "openalex": "https://openalex.org/A5099033440",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of Maine",
+   "city": "Orono",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 44.883121490478516,
+   "lon": -68.67198181152344
   },
   {
    "name": "Rudi Verovnik",
@@ -8346,6 +8554,19 @@
    "countryCode": "CN",
    "lat": 39.9075,
    "lon": 116.39723
+  },
+  {
+   "name": "Saoirse Kelleher",
+   "orcid": "https://orcid.org/0000-0002-4614-5753",
+   "openalex": "https://openalex.org/A5114345397",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "The University of Melbourne",
+   "city": "Melbourne",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -37.814,
+   "lon": 144.96332
   },
   {
    "name": "Sara E. Campbell",
@@ -8751,19 +8972,6 @@
    "lon": null
   },
   {
-   "name": "Stefan J. G. Vriend",
-   "orcid": "https://orcid.org/0000-0002-9006-5988",
-   "openalex": "https://openalex.org/A5008618581",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "Netherlands Institute of Ecology",
-   "city": "Wageningen",
-   "country": "Netherlands",
-   "countryCode": "NL",
-   "lat": 51.970001220703125,
-   "lon": 5.666669845581055
-  },
-  {
    "name": "Stefan Pinkert",
    "orcid": "https://orcid.org/0000-0002-8348-2337",
    "openalex": "https://openalex.org/A5016141816",
@@ -8788,6 +8996,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Stephanie Flaman",
+   "orcid": "https://orcid.org/0000-0003-2515-3452",
+   "openalex": "https://openalex.org/A5115678094",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of Regina",
+   "city": "Regina",
+   "country": "Canada",
+   "countryCode": "CA",
+   "lat": 50.45008,
+   "lon": -104.6178
   },
   {
    "name": "Stephen M. Ferguson",
@@ -8944,6 +9165,19 @@
    "countryCode": "RU",
    "lat": 59.93863,
    "lon": 30.31413
+  },
+  {
+   "name": "Swastika Issar",
+   "orcid": "https://orcid.org/0000-0002-1738-7198",
+   "openalex": "https://openalex.org/A5022112595",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Sylvaine Giakoumi",
@@ -9529,19 +9763,6 @@
    "countryCode": "HK",
    "lat": 22.26861,
    "lon": 114.12924
-  },
-  {
-   "name": "Yung En Chee",
-   "orcid": "https://orcid.org/0000-0002-8478-373X",
-   "openalex": "https://openalex.org/A5010665151",
-   "works": 1,
-   "lastYear": 2021,
-   "institution": "The University of Melbourne",
-   "city": "Melbourne",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.814,
-   "lon": 144.96332
   },
   {
    "name": "Yushin Shinoda",
