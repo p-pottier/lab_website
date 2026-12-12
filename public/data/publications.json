@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "publications": [
   {
    "id": "10.1038/s41559-026-03117-y",
@@ -1625,242 +1625,6 @@
    "altmetric": null
   },
   {
-   "id": "10.32942/x20400",
-   "doi": "10.32942/x20400",
-   "title": "SORTEE five years on: taking stock of the Society for Open, Reliable, and Transparent Ecology and Evolutionary biology",
-   "authors": [
-    {
-     "name": "Timothy Parker",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Dominique Roche",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Rose O'Dea",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Edward Ivimey-Cook",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Marija Purgar",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Kaija Gahm",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Elliot Gould",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Matthieu Paquet",
-     "orcid": "https://orcid.org/0000-0003-1182-2299",
-     "isSelf": false
-    },
-    {
-     "name": "Juliette Tariel-Adam",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Alexa Fredston",
-     "orcid": "https://orcid.org/0000-0002-5449-7054",
-     "isSelf": false
-    },
-    {
-     "name": "Christian John",
-     "orcid": "https://orcid.org/0000-0002-6249-040X",
-     "isSelf": false
-    },
-    {
-     "name": "Bawan Amin",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "David Angelini",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Lewis Bartlett",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Samantha Burke",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Antica Culina",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Szymon Drobniak",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Hannah Dugdale",
-     "orcid": "https://orcid.org/0000-0001-8769-0099",
-     "isSelf": false
-    },
-    {
-     "name": "Stephanie Flaman",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Natasha Gownaris",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Matthew Grainger",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Friederike Hillemann",
-     "orcid": "https://orcid.org/0000-0002-8992-0676",
-     "isSelf": false
-    },
-    {
-     "name": "Malika Ihle",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Swastika Issar",
-     "orcid": "https://orcid.org/0000-0002-1738-7198",
-     "isSelf": false
-    },
-    {
-     "name": "Saoirse Kelleher",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Clint Kelly",
-     "orcid": "https://orcid.org/0000-0002-0693-7211",
-     "isSelf": false
-    },
-    {
-     "name": "Ruby Krasnow",
-     "orcid": "https://orcid.org/0009-0007-0531-8420",
-     "isSelf": false
-    },
-    {
-     "name": "Brooke Long-Fox",
-     "orcid": "https://orcid.org/0000-0002-2718-647X",
-     "isSelf": false
-    },
-    {
-     "name": "Ian Moodie",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Shinichi Nakagawa",
-     "orcid": "https://orcid.org/0000-0002-7765-5182",
-     "isSelf": false
-    },
-    {
-     "name": "Daniel Noble",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Joel Pick",
-     "orcid": "https://orcid.org/0000-0002-6295-3742",
-     "isSelf": false
-    },
-    {
-     "name": "Natalie van Dis",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Stefan Vriend",
-     "orcid": "https://orcid.org/0000-0002-9006-5988",
-     "isSelf": false
-    },
-    {
-     "name": "Oakleigh Wilson",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Michael Bertram",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Esteban Fernández-Juricic",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Ineta Kačergytė",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Patrice Pottier",
-     "orcid": null,
-     "isSelf": true
-    },
-    {
-     "name": "Alfredo Sánchez-Tójar",
-     "orcid": "https://orcid.org/0000-0002-2886-0649",
-     "isSelf": false
-    },
-    {
-     "name": "Aidan Tan",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Bonnie Wintle",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Malgorzata Lagisz",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Timothy Parker, Dominique Roche, Rose O'Dea, Edward Ivimey-Cook, Marija Purgar, Kaija Gahm, Elliot Gould, Matthieu Paquet, Juliette Tariel-Adam, Alexa Fredston, Christian John, Bawan Amin, David Angelini, Lewis Bartlett, Samantha Burke, Antica Culina, Szymon Drobniak, Hannah Dugdale, Stephanie Flaman, Natasha Gownaris, Matthew Grainger, Friederike Hillemann, Malika Ihle, Swastika Issar, Saoirse Kelleher, Clint Kelly, Ruby Krasnow, Brooke Long-Fox, Ian Moodie, Shinichi Nakagawa, Daniel Noble, Joel Pick, Natalie van Dis, Stefan Vriend, Oakleigh Wilson, Michael Bertram, Esteban Fernández-Juricic, Ineta Kačergytė, Patrice Pottier, Alfredo Sánchez-Tójar, Aidan Tan, Bonnie Wintle, Malgorzata Lagisz",
-   "journal": "EcoEvoRxiv",
-   "year": 2026,
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "kind": "preprint",
-   "isOA": true,
-   "oaUrl": "https://ecoevorxiv.org/repository/object/15646/download/27161/",
-   "url": "https://doi.org/10.32942/x20400",
-   "citations": 0,
-   "abstract": "In five years, the Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology (SORTEE) has grown from a small network of like-minded researchers into a grassroots, international community. Founded in late 2020, SORTEE works to make ecology and evolutionary biology more open, reliable, and transparent at a time when prevailing incentives in academia often reward novelty and quantity over rigour. The society is run largely by early-career researchers and sustained by volunteers and small donations. Around this community, SORTEE has built a portfolio of services and infrastructure: EcoEvoRxiv, a community-governed preprint and postprint server; an annual virtual conference; monthly Code Clubs; a regular workshop and webinar series; and collaborative meta-research projects. The society also produced the first standardised guidelines for data and code quality control in ecology and evolutionary biology, now used by data editors at multiple journals. Over the next five years, SORTEE aims to build on this momentum to promote evidence-based change in how research is funded, conducted, evaluated, and taught, with a particular focus on education, regional outreach, advocacy, and meta-research to inform science policy. SORTEE offers a model for how volunteer-led communities can help drive cultural change in research.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
    "id": "10.1186/s12915-024-02101-x",
    "doi": "10.1186/s12915-024-02101-x",
    "title": "Same data, different analysts: variation in effect sizes due to analytical decisions in ecology and evolutionary biology",
@@ -3426,7 +3190,7 @@
    "isOA": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1186/s12915-024-02101-x.pdf",
    "url": "https://doi.org/10.1186/s12915-024-02101-x",
-   "citations": 155,
+   "citations": 156,
    "abstract": "Although variation in effect sizes and predicted values among studies of similar phenomena is inevitable, such variation far exceeds what might be produced by sampling error alone. One possible explanation for variation among results is differences among researchers in the decisions they make regarding statistical analyses. A growing array of studies has explored this analytical variability in different fields and has found substantial variability among results despite analysts having the same data and research question. Many of these studies have been in the social sciences, but one small \"many analyst\" study found similar variability in ecology. We expanded the scope of this prior work by implementing a large-scale empirical exploration of the variation in effect sizes and model predictions generated by the analytical decisions of different researchers in ecology and evolutionary biology. We used two unpublished datasets, one from evolutionary ecology (blue tit, Cyanistes caeruleus, to compare sibling number and nestling growth) and one from conservation ecology (Eucalyptus, to compare grass cover and tree seedling recruitment). The project leaders recruited 174 analyst teams, comprising 246 analysts, to investigate the answers to prespecified research questions. Analyses conducted by these teams yielded 141 usable effects (compatible with our meta-analyses and with all necessary information provided) for the blue tit dataset, and 85 usable effects for the Eucalyptus dataset. We found substantial heterogeneity among results for both datasets, although the patterns of variation differed between them. For the blue tit analyses, the average effect was convincingly negative, with less growth for nestlings living with more siblings, but there was near continuous variation in effect size from large negative effects to effects near zero, and even effects crossing the traditional threshold of statistical significance in the opposite direction. In contrast, the average relationship between grass cover and Eucalyptus seedling number was only slightly negative and not convincingly different from zero, and most effects ranged from weakly negative to weakly positive, with about a third of effects crossing the traditional threshold of significance in one direction or the other. However, there were also several striking outliers in the Eucalyptus dataset, with effects far from zero. For both datasets, we found substantial variation in the variable selection and random effects structures among analyses, as well as in the ratings of the analytical methods by peer reviewers, but we found no strong relationship between any of these and deviation from the meta-analytic mean. In other words, analyses with results that were far from the mean were no more or less likely to have dissimilar variable sets, use random effects in their models, or receive poor peer reviews than those analyses that found results that were close to the mean. The existence of substantial variability among analysis outcomes raises important questions about how ecologists and evolutionary biologists should interpret published results, and how they should conduct analyses in the future.",
    "preprintUrl": null,
    "altmetric": null
@@ -4430,7 +4194,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1098/rspb.2024.1222",
    "url": "https://doi.org/10.1098/rspb.2024.1222",
-   "citations": 106,
+   "citations": 107,
    "abstract": "In a growing digital landscape, enhancing the discoverability and resonance of scientific articles is essential. Here, we offer 10 recommendations to amplify the discoverability of studies in search engines and databases. Particularly, we argue that the strategic use and placement of key terms in the title, abstract and keyword sections can boost indexing and appeal. By surveying 230 journals in ecology and evolutionary biology, we found that current author guidelines may unintentionally limit article findability. Our survey of 5323 studies revealed that authors frequently exhaust abstract word limits-particularly those capped under 250 words. This suggests that current guidelines may be overly restrictive and not optimized to increase the dissemination and discoverability of digital publications. Additionally, 92% of studies used redundant keywords in the title or abstract, undermining optimal indexing in databases. We encourage adopting structured abstracts to maximize the incorporation of key terms in titles, abstracts and keywords. In addition, we encourage the relaxation of abstract and keyword limitations in journals with strict guidelines, and the inclusion of multilingual abstracts to broaden global accessibility. These recommendations to editors are designed to improve article engagement and facilitate evidence synthesis, thereby aligning scientific publishing with the modern needs of academic research.",
    "preprintUrl": "https://doi.org/10.1101/2023.10.02.559861",
    "altmetric": null
@@ -4631,7 +4395,7 @@
    "isOA": true,
    "oaUrl": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2023.2840",
    "url": "https://doi.org/10.1098/rspb.2023.2840",
-   "citations": 94,
+   "citations": 95,
    "abstract": "Scientific knowledge is produced in multiple languages but is predominantly published in English. This practice creates a language barrier to generate and transfer scientific knowledge between communities with diverse linguistic backgrounds, hindering the ability of scholars and communities to address global challenges and achieve diversity and equity in science, technology, engineering and mathematics (STEM). To overcome those barriers, publishers and journals should provide a fair system that supports non-native English speakers and disseminates knowledge across the globe. We surveyed policies of 736 journals in biological sciences to assess their linguistic inclusivity, identify predictors of inclusivity, and propose actions to overcome language barriers in academic publishing. Our assessment revealed a grim landscape where most journals were making minimal efforts to overcome language barriers. The impact factor of journals was negatively associated with adopting a number of inclusive policies whereas ownership by a scientific society tended to have a positive association. Contrary to our expectations, the proportion of both open access articles and editors based in non-English speaking countries did not have a major positive association with the adoption of linguistically inclusive policies. We proposed a set of actions to overcome language barriers in academic publishing, including the renegotiation of power dynamics between publishers and editorial boards.",
    "preprintUrl": null,
    "altmetric": null
@@ -4747,7 +4511,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14270",
    "url": "https://doi.org/10.1111/2041-210x.14270",
-   "citations": 71,
+   "citations": 72,
    "abstract": "Increasing attention has been drawn to the misuse of statistical methods over recent years, with particular concern about the prevalence of practices such as poor experimental design, cherry picking and inadequate reporting. These failures are largely unintentional and no more common in ecology than in other scientific disciplines, with many of them easily remedied given the right guidance. Originating from a discussion at the 2020 International Statistical Ecology Conference, we show how ecologists can build their research following four guiding principles for impactful statistical research practices: (1) define a focussed research question, then plan sampling and analysis to answer it; (2) develop a model that accounts for the distribution and dependence of your data; (3) emphasise effect sizes to replace statistical significance with ecological relevance; and (4) report your methods and findings in sufficient detail so that your research is valid and reproducible. These principles provide a framework for experimental design and reporting that guards against unsound practices. Starting with a well‐defined research question allows researchers to create an efficient study to answer it, and guards against poor research practices that lead to poor estimation of the direction, magnitude, and uncertainty of ecological relationships, and to poor replicability. Correct and appropriate statistical models give sound conclusions. Good reporting practices and a focus on ecological relevance make results impactful and replicable. Illustrated with two examples—an experiment to study the impact of disturbance on upland wetlands, and an observational study on blue tit colouring—this paper explains the rationale for the selection and use of effective statistical practices and provides practical guidance for ecologists seeking to improve their use of statistical methods.",
    "preprintUrl": "https://doi.org/10.48550/arxiv.2302.01528",
    "altmetric": null
@@ -5383,7 +5147,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14152",
    "url": "https://doi.org/10.1111/2041-210x.14152",
-   "citations": 248,
+   "citations": 249,
    "abstract": "Although meta‐analysis has become an essential tool in ecology and evolution, reporting of meta‐analytic results can still be much improved. To aid this, we have introduced the orchard plot, which presents not only overall estimates and their confidence intervals, but also shows corresponding heterogeneity (as prediction intervals) and individual effect sizes. Here, we have added significant enhancements by integrating many new functionalities into orchaRd 2.0. This updated version allows the visualisation of heteroscedasticity (different variances across levels of a categorical moderator), marginal estimates (e.g. marginalising out effects other than the one visualised), conditional estimates (i.e. estimates of different groups conditioned upon specific values of a continuous variable) and visualisations of all types of interactions between two categorical/continuous moderators. orchaRd 2.0 has additional functions which calculate key statistics from multilevel meta‐analytic models such as I 2 and R 2. Importantly, orchaRd 2.0 contributes to better reporting by complying with PRISMA‐EcoEvo (preferred reporting items for systematic reviews and meta‐analyses in ecology and evolution). Taken together, orchaRd 2.0 can improve the presentation of meta‐analytic results and facilitate the exploration of previously neglected patterns. In addition, as a part of a literature survey, we found that graphical packages are rarely cited (~3%). We plea that researchers credit developers and maintainers of graphical packages, for example, by citations in a figure legend, acknowledging the use of relevant packages.",
    "preprintUrl": null,
    "altmetric": null
@@ -6015,7 +5779,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1098/rspb.2022.1113",
    "url": "https://doi.org/10.1098/rspb.2022.1113",
-   "citations": 227,
+   "citations": 228,
    "abstract": "The biological sciences community is increasingly recognizing the value of open, reproducible and transparent research practices for science and society at large. Despite this recognition, many researchers fail to share their data and code publicly. This pattern may arise from knowledge barriers about how to archive data and code, concerns about its reuse, and misaligned career incentives. Here, we define, categorize and discuss barriers to data and code sharing that are relevant to many research fields. We explore how real and perceived barriers might be overcome or reframed in the light of the benefits relative to costs. By elucidating these barriers and the contexts in which they arise, we can take steps to mitigate them and align our actions with the goals of open science, both as individual scientists and as a scientific community.",
    "preprintUrl": null,
    "altmetric": null
@@ -6112,7 +5876,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1038/s41467-022-32953-2",
    "url": "https://doi.org/10.1038/s41467-022-32953-2",
-   "citations": 177,
+   "citations": 176,
    "abstract": "Extreme temperature events are increasing in frequency and intensity due to climate change. Such events threaten insects, including pollinators, pests and disease vectors. Insect critical thermal limits can be enhanced through acclimation, yet evidence that plasticity aids survival at extreme temperatures is limited. Here, using meta-analyses across 1374 effect sizes, 74 studies and 102 species, we show that thermal limit plasticity is pervasive but generally weak: per 1 °C rise in acclimation temperature, critical thermal maximum increases by 0.09 °C; and per 1 °C decline, critical thermal minimum decreases by 0.15 °C. Moreover, small but significant publication bias suggests that the magnitude of plasticity is marginally overestimated. We find juvenile insects are more plastic than adults, highlighting that physiological responses of insects vary through ontogeny. Overall, we show critical thermal limit plasticity is likely of limited benefit to insects during extreme climatic events, yet we need more studies in under-represented taxa and geographic regions.",
    "preprintUrl": null,
    "altmetric": null
@@ -6456,6 +6220,107 @@
    "citations": 2,
    "abstract": "Behavioural phenotyping is often time and labour-intensive, which can come at a cost to sample size and statistical precision. This is particularly a concern given that behaviours are often highly variable within and between individuals, so naturally requires a larger sample size. Drosophila melanogaster is a common model system in many research fields, and behavioural observations are frequently required. While D. melanogaster has a rapid lifecycle that enables large numbers of flies to be reared for experiments, they are still subject to methodological bottlenecks for behavioural observations. Additionally, their small and delicate bodies make it difficult to observe certain behaviours in real-time, for example, in movement tracking or when performing repeated assays on the same individuals. Here, we present a method, pilot data, custom data processing and analysis scripts for high-throughput behavioural phenotyping in D. melanogaster, as well as general remarks for future studies. We used automatic tracking units to measure three behaviours in the same individuals: locomotor activity, exploratory behaviour in a Y-maze, and habituation to a startle response stimulus. We then examined between-individual variation and trait correlations using our pilot data. Through this, we show that these behaviours are amenable to high-throughput automated tracking, with locomotor activity generating the most straightforward and high-quality data. These methods can be used to free up time and labour to allocate to increasing sample sizes and can be used to address a range of biological questions in ecology, evolution, and beyond.",
    "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1186/s12915-021-01006-3",
+   "doi": "10.1186/s12915-021-01006-3",
+   "title": "Towards open, reliable, and transparent ecology and evolutionary biology",
+   "authors": [
+    {
+     "name": "Rose E. O’Dea",
+     "orcid": "https://orcid.org/0000-0001-8177-5075",
+     "isSelf": false
+    },
+    {
+     "name": "Timothy H. Parker",
+     "orcid": "https://orcid.org/0000-0003-2995-5284",
+     "isSelf": false
+    },
+    {
+     "name": "Yung En Chee",
+     "orcid": "https://orcid.org/0000-0002-8478-373X",
+     "isSelf": false
+    },
+    {
+     "name": "Antica Culina",
+     "orcid": "https://orcid.org/0000-0003-2910-8085",
+     "isSelf": false
+    },
+    {
+     "name": "Szymon M. Drobniak",
+     "orcid": "https://orcid.org/0000-0001-8101-6247",
+     "isSelf": false
+    },
+    {
+     "name": "David H. Duncan",
+     "orcid": "https://orcid.org/0000-0003-4411-8214",
+     "isSelf": false
+    },
+    {
+     "name": "Fiona Fidler",
+     "orcid": "https://orcid.org/0000-0002-2700-2562",
+     "isSelf": false
+    },
+    {
+     "name": "Elliot Gould",
+     "orcid": "https://orcid.org/0000-0002-6585-538X",
+     "isSelf": false
+    },
+    {
+     "name": "Malika Ihle",
+     "orcid": "https://orcid.org/0000-0002-3242-5981",
+     "isSelf": false
+    },
+    {
+     "name": "Clint D. Kelly",
+     "orcid": "https://orcid.org/0000-0002-0693-7211",
+     "isSelf": false
+    },
+    {
+     "name": "Malgorzata Lagisz",
+     "orcid": "https://orcid.org/0000-0002-3993-6127",
+     "isSelf": false
+    },
+    {
+     "name": "Dominique G. Roche",
+     "orcid": "https://orcid.org/0000-0002-3326-864X",
+     "isSelf": false
+    },
+    {
+     "name": "Alfredo Sánchez-Tójar",
+     "orcid": "https://orcid.org/0000-0002-2886-0649",
+     "isSelf": false
+    },
+    {
+     "name": "David P. Wilkinson",
+     "orcid": "https://orcid.org/0000-0002-9560-6499",
+     "isSelf": false
+    },
+    {
+     "name": "Bonnie C. Wintle",
+     "orcid": "https://orcid.org/0000-0003-0236-6906",
+     "isSelf": false
+    },
+    {
+     "name": "Shinichi Nakagawa",
+     "orcid": "https://orcid.org/0000-0002-7765-5182",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Rose E. O’Dea, Timothy H. Parker, Yung En Chee, Antica Culina, Szymon M. Drobniak, David H. Duncan, Fiona Fidler, Elliot Gould, Malika Ihle, Clint D. Kelly, Malgorzata Lagisz, Dominique G. Roche, Alfredo Sánchez-Tójar, David P. Wilkinson, Bonnie C. Wintle, Shinichi Nakagawa",
+   "journal": "BMC Biology",
+   "year": 2021,
+   "volume": "19",
+   "issue": "1",
+   "pages": "68",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://bmcbiol.biomedcentral.com/track/pdf/10.1186/s12915-021-01006-3",
+   "url": "https://doi.org/10.1186/s12915-021-01006-3",
+   "citations": 90,
+   "abstract": "Unreliable research programmes waste funds, time, and even the lives of the organisms we seek to help and understand. Reducing this waste and increasing the value of scientific evidence require changing the actions of both individual researchers and the institutions they depend on for employment and promotion. While ecologists and evolutionary biologists have somewhat improved research transparency over the past decade (e.g. more data sharing), major obstacles remain. In this commentary, we lift our gaze to the horizon to imagine how researchers and institutions can clear the path towards more credible and effective research programmes.",
+   "preprintUrl": "https://doi.org/10.32942/x20400",
    "altmetric": null
   },
   {
