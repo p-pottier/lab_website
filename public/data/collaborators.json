@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "total": 741,
+ "updated": "2026-12-13",
+ "total": 738,
  "countries": 60,
  "institutions": 274,
  "byCountry": {
@@ -2576,19 +2576,6 @@
    "lon": null
   },
   {
-   "name": "Brian Gallagher",
-   "orcid": "https://orcid.org/0000-0002-9990-8363",
-   "openalex": null,
-   "works": 1,
-   "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
-  },
-  {
    "name": "Bruno Eleres Soares",
    "orcid": "https://orcid.org/0000-0001-5678-0403",
    "openalex": "https://openalex.org/A5062113641",
@@ -4306,10 +4293,10 @@
   },
   {
    "name": "Gallagher B",
-   "orcid": null,
+   "orcid": "https://orcid.org/0000-0002-9990-8363",
    "openalex": "https://openalex.org/A5159807238",
    "works": 1,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "Concordia University",
    "city": "Montreal",
    "country": "Canada",
@@ -6309,19 +6296,6 @@
   {
    "name": "Luke Eberhart-Hertel",
    "orcid": "https://orcid.org/0000-0001-7311-6088",
-   "openalex": null,
-   "works": 1,
-   "lastYear": 2025,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
-  },
-  {
-   "name": "Luke J. Eberhart-Hertel",
-   "orcid": null,
    "openalex": "https://openalex.org/A5140034105",
    "works": 1,
    "lastYear": 2025,
@@ -6983,7 +6957,7 @@
    "lon": null
   },
   {
-   "name": "Michael Andrew Mccarthy",
+   "name": "Michael A. McCarthy",
    "orcid": "https://orcid.org/0000-0003-1039-7980",
    "openalex": "https://openalex.org/A5025024507",
    "works": 1,
@@ -7477,7 +7451,7 @@
    "lon": null
   },
   {
-   "name": "Nussaïbah Begum Raja",
+   "name": "Nussaïbah B. Raja",
    "orcid": "https://orcid.org/0000-0002-0000-3944",
    "openalex": "https://openalex.org/A5003814650",
    "works": 1,
@@ -8387,7 +8361,7 @@
    "lon": -83.92074
   },
   {
-   "name": "Sara Louise Gandy",
+   "name": "Sara Gandy",
    "orcid": "https://orcid.org/0000-0003-2579-4479",
    "openalex": "https://openalex.org/A5018629087",
    "works": 1,
@@ -8752,10 +8726,10 @@
   },
   {
    "name": "Simpson Z",
-   "orcid": null,
+   "orcid": "https://orcid.org/0000-0001-8075-810X",
    "openalex": "https://openalex.org/A5159801673",
    "works": 1,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "Agricultural Research Service",
    "city": "Washington",
    "country": "United States",
@@ -9599,19 +9573,6 @@
    "name": "Zacharia Zouhair",
    "orcid": null,
    "openalex": "https://openalex.org/A5151731812",
-   "works": 1,
-   "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
-  },
-  {
-   "name": "Zachary Simpson",
-   "orcid": "https://orcid.org/0000-0001-8075-810X",
-   "openalex": null,
    "works": 1,
    "lastYear": 2026,
    "institution": null,
