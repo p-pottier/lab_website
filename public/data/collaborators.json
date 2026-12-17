@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "total": 738,
  "countries": 60,
  "institutions": 274,
@@ -5003,8 +5003,8 @@
    "city": "Clemson",
    "country": "United States",
    "countryCode": "US",
-   "lat": 34.683441162109375,
-   "lon": -82.83737182617188
+   "lat": 34.68344,
+   "lon": -82.83737
   },
   {
    "name": "Javiera P. Jara-Díaz",
@@ -6303,8 +6303,8 @@
    "city": "Martinsried",
    "country": "Germany",
    "countryCode": "DE",
-   "lat": 48.10731887817383,
-   "lon": 11.451959609985352
+   "lat": 48.10732,
+   "lon": 11.45196
   },
   {
    "name": "Luna L. Sánchez‐Reyes",
@@ -6420,8 +6420,8 @@
    "city": "Daugavpils",
    "country": "Latvia",
    "countryCode": "LV",
-   "lat": 55.883331298828125,
-   "lon": 26.5333309173584
+   "lat": 55.88333,
+   "lon": 26.53333
   },
   {
    "name": "Malika Ihle",
@@ -7837,8 +7837,8 @@
    "city": "Martinsried",
    "country": "Germany",
    "countryCode": "DE",
-   "lat": 48.10731887817383,
-   "lon": 11.451959609985352
+   "lat": 48.10732,
+   "lon": 11.45196
   },
   {
    "name": "Piotr Skórka",
@@ -9449,8 +9449,8 @@
    "city": "Martinsried",
    "country": "Germany",
    "countryCode": "DE",
-   "lat": 48.10731887817383,
-   "lon": 11.451959609985352
+   "lat": 48.10732,
+   "lon": 11.45196
   },
   {
    "name": "Xanthe J. Walker",
