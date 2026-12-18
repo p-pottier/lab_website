@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "total": 738,
  "countries": 60,
- "institutions": 274,
+ "institutions": 275,
  "byCountry": {
   "Japan": 8,
   "Poland": 6,
@@ -13,7 +13,7 @@
   "Sweden": 35,
   "United Kingdom": 48,
   "Mexico": 5,
-  "United States": 61,
+  "United States": 62,
   "Portugal": 5,
   "Switzerland": 10,
   "Croatia": 2,
@@ -756,7 +756,7 @@
    "lon": 174.76349
   },
   {
-   "name": "David P. Wilkinson",
+   "name": "David Peter Wilkinson",
    "orcid": "https://orcid.org/0000-0002-9560-6499",
    "openalex": "https://openalex.org/A5078476590",
    "works": 2,
@@ -1029,7 +1029,7 @@
    "lon": 18.86676
   },
   {
-   "name": "José O. Valdebenito",
+   "name": "José Osvaldo Valdebenito",
    "orcid": "https://orcid.org/0000-0002-6709-6305",
    "openalex": "https://openalex.org/A5016919165",
    "works": 2,
@@ -1146,7 +1146,7 @@
    "lon": 8.55
   },
   {
-   "name": "Luis Kuchenmüller",
+   "name": "Luis L. Kuchenmüller",
    "orcid": "https://orcid.org/0000-0003-1850-5341",
    "openalex": "https://openalex.org/A5003296540",
    "works": 2,
@@ -1237,7 +1237,7 @@
    "lon": 153.02809
   },
   {
-   "name": "Matthew J. Grainger",
+   "name": "Matthew James Grainger",
    "orcid": "https://orcid.org/0000-0001-8426-6495",
    "openalex": "https://openalex.org/A5078807791",
    "works": 2,
@@ -1471,7 +1471,7 @@
    "lon": -2.97794
   },
   {
-   "name": "Vanessa Kellermann",
+   "name": "Vanessa M. Kellermann",
    "orcid": "https://orcid.org/0000-0002-9859-9642",
    "openalex": "https://openalex.org/A5078269788",
    "works": 2,
@@ -2459,7 +2459,7 @@
    "lon": null
   },
   {
-   "name": "Bernd J. Berauer",
+   "name": "Bernd Josef Berauer",
    "orcid": "https://orcid.org/0000-0002-9472-1532",
    "openalex": "https://openalex.org/A5004505583",
    "works": 1,
@@ -3538,7 +3538,7 @@
    "lon": null
   },
   {
-   "name": "Drew Altschul",
+   "name": "Drew M. Altschul",
    "orcid": "https://orcid.org/0000-0001-7053-4209",
    "openalex": "https://openalex.org/A5005978689",
    "works": 1,
@@ -3616,7 +3616,7 @@
    "lon": 0.11667
   },
   {
-   "name": "Eirik R. Åsheim",
+   "name": "Eirik Ryvoll Åsheim",
    "orcid": "https://orcid.org/0000-0002-8171-9732",
    "openalex": "https://openalex.org/A5016245321",
    "works": 1,
@@ -3850,6 +3850,19 @@
    "lon": null
   },
   {
+   "name": "Erin M. C. Stewart",
+   "orcid": "https://orcid.org/0000-0002-9948-3481",
+   "openalex": "https://openalex.org/A5032665295",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Trent University",
+   "city": "Peterborough",
+   "country": "Canada",
+   "countryCode": "CA",
+   "lat": 44.30012,
+   "lon": -78.31623
+  },
+  {
    "name": "Erin S. McCallum",
    "orcid": "https://orcid.org/0000-0001-5426-9652",
    "openalex": null,
@@ -3861,19 +3874,6 @@
    "countryCode": null,
    "lat": null,
    "lon": null
-  },
-  {
-   "name": "Erin Stewart",
-   "orcid": "https://orcid.org/0000-0002-9948-3481",
-   "openalex": "https://openalex.org/A5032665295",
-   "works": 1,
-   "lastYear": 2026,
-   "institution": "Trent University",
-   "city": "Peterborough",
-   "country": "Canada",
-   "countryCode": "CA",
-   "lat": 44.30012,
-   "lon": -78.31623
   },
   {
    "name": "Esperanza C. Iranzo",
@@ -5059,7 +5059,7 @@
    "lon": null
   },
   {
-   "name": "Jelaine L. Gan",
+   "name": "Jelaine Lim Gan",
    "orcid": "https://orcid.org/0000-0002-2472-8990",
    "openalex": "https://openalex.org/A5029441705",
    "works": 1,
@@ -5358,19 +5358,6 @@
    "lon": 10.21076
   },
   {
-   "name": "John Fieberg",
-   "orcid": "https://orcid.org/0000-0002-3180-7021",
-   "openalex": "https://openalex.org/A5030821429",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "University of Minnesota",
-   "city": "Minneapolis",
-   "country": "United States",
-   "countryCode": "US",
-   "lat": 44.97997,
-   "lon": -93.26384
-  },
-  {
    "name": "John Harold Paterson",
    "orcid": null,
    "openalex": null,
@@ -5389,12 +5376,25 @@
    "openalex": "https://openalex.org/A5059838823",
    "works": 1,
    "lastYear": 2024,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Sable Systems International (United States)",
+   "city": "North Las Vegas",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 36.19886,
+   "lon": -115.1175
+  },
+  {
+   "name": "John R. Fieberg",
+   "orcid": "https://orcid.org/0000-0002-3180-7021",
+   "openalex": "https://openalex.org/A5030821429",
+   "works": 1,
+   "lastYear": 2025,
+   "institution": "University of Minnesota",
+   "city": "Minneapolis",
+   "country": "United States",
+   "countryCode": "US",
+   "lat": 44.97997,
+   "lon": -93.26384
   },
   {
    "name": "Johnattan Hernández‐Cumplido",
@@ -6437,7 +6437,7 @@
    "lon": -1.25596
   },
   {
-   "name": "Manuela S. Santana",
+   "name": "Manuela Santos Santana",
    "orcid": "https://orcid.org/0000-0002-4101-595X",
    "openalex": "https://openalex.org/A5078304418",
    "works": 1,
@@ -7035,19 +7035,6 @@
    "lon": null
   },
   {
-   "name": "Michael Kearney",
-   "orcid": "https://orcid.org/0000-0002-3349-8744",
-   "openalex": "https://openalex.org/A5066939927",
-   "works": 1,
-   "lastYear": 2025,
-   "institution": "The University of Melbourne",
-   "city": "Melbourne",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.814,
-   "lon": 144.96332
-  },
-  {
    "name": "Michael Manhart",
    "orcid": "https://orcid.org/0000-0003-3791-9056",
    "openalex": null,
@@ -7072,6 +7059,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Michael Ray Kearney",
+   "orcid": "https://orcid.org/0000-0002-3349-8744",
+   "openalex": "https://openalex.org/A5066939927",
+   "works": 1,
+   "lastYear": 2025,
+   "institution": "The University of Melbourne",
+   "city": "Melbourne",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -37.814,
+   "lon": 144.96332
   },
   {
    "name": "Michael S. Rosenberg",
@@ -8036,7 +8036,7 @@
    "lon": 151.20732
   },
   {
-   "name": "Regan Early",
+   "name": "Regan I. Early",
    "orcid": "https://orcid.org/0000-0003-4108-5904",
    "openalex": "https://openalex.org/A5016006649",
    "works": 1,
