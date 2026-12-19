@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources": [
   "ORCID",
   "Crossref",
@@ -9,11 +9,11 @@
  "citations": 2377,
  "hIndex": 21,
  "i10Index": 31,
- "works": 50,
+ "works": 51,
  "articles": 42,
- "preprints": 8,
- "firstAuthor": 11,
- "coAuthors": 738,
+ "preprints": 9,
+ "firstAuthor": 12,
+ "coAuthors": 741,
  "countries": 60,
  "citationsByYear": [
   {
@@ -30,19 +30,19 @@
   },
   {
    "year": 2023,
-   "cited_by_count": 202
+   "cited_by_count": 204
   },
   {
    "year": 2024,
-   "cited_by_count": 420
+   "cited_by_count": 426
   },
   {
    "year": 2025,
-   "cited_by_count": 654
+   "cited_by_count": 663
   },
   {
    "year": 2026,
-   "cited_by_count": 1014
+   "cited_by_count": 1039
   }
  ]
 }

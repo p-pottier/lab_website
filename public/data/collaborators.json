@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18",
- "total": 738,
+ "updated": "2026-12-19",
+ "total": 741,
  "countries": 60,
  "institutions": 275,
  "byCountry": {
@@ -8,9 +8,9 @@
   "Poland": 6,
   "Australia": 118,
   "Germany": 37,
+  "Sweden": 35,
   "Canada": 32,
   "France": 14,
-  "Sweden": 35,
   "United Kingdom": 48,
   "Mexico": 5,
   "United States": 62,
@@ -275,6 +275,19 @@
    "lon": 153.02809
   },
   {
+   "name": "Zara‐Louise Cowan",
+   "orcid": "https://orcid.org/0000-0002-3862-7111",
+   "openalex": "https://openalex.org/A5038237021",
+   "works": 5,
+   "lastYear": 2026,
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
+  },
+  {
    "name": "Dominique G. Roche",
    "orcid": "https://orcid.org/0000-0002-3326-864X",
    "openalex": "https://openalex.org/A5026876706",
@@ -351,19 +364,6 @@
    "countryCode": "GB",
    "lat": 50.72359848022461,
    "lon": -3.527509927749634
-  },
-  {
-   "name": "Zara‐Louise Cowan",
-   "orcid": "https://orcid.org/0000-0002-3862-7111",
-   "openalex": "https://openalex.org/A5038237021",
-   "works": 4,
-   "lastYear": 2026,
-   "institution": "University of Gothenburg",
-   "city": "Gothenburg",
-   "country": "Sweden",
-   "countryCode": "SE",
-   "lat": 57.70716,
-   "lon": 11.96679
   },
   {
    "name": "A. Nayelli Rivera‐Villanueva",
@@ -483,6 +483,19 @@
    "lon": 144.96332
   },
   {
+   "name": "Fredrik Jutfelt",
+   "orcid": "https://orcid.org/0000-0001-9838-3991",
+   "openalex": "https://openalex.org/A5005103518",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
+  },
+  {
    "name": "Hester Weaving",
    "orcid": "https://orcid.org/0000-0002-9093-0556",
    "openalex": "https://openalex.org/A5010209014",
@@ -533,6 +546,19 @@
    "countryCode": "AU",
    "lat": -33.86785,
    "lon": 151.20732
+  },
+  {
+   "name": "Mafalda Tomás",
+   "orcid": "https://orcid.org/0000-0002-1898-4779",
+   "openalex": "https://openalex.org/A5111273314",
+   "works": 3,
+   "lastYear": 2026,
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
   },
   {
    "name": "Magdalena M. Mair",
@@ -873,19 +899,6 @@
    "lon": 144.96332
   },
   {
-   "name": "Fredrik Jutfelt",
-   "orcid": "https://orcid.org/0000-0001-9838-3991",
-   "openalex": "https://openalex.org/A5005103518",
-   "works": 2,
-   "lastYear": 2026,
-   "institution": "University of Gothenburg",
-   "city": "Gothenburg",
-   "country": "Sweden",
-   "countryCode": "SE",
-   "lat": 57.70716,
-   "lon": 11.96679
-  },
-  {
    "name": "Gideon Gywa Deme",
    "orcid": "https://orcid.org/0000-0002-0537-6707",
    "openalex": "https://openalex.org/A5014131655",
@@ -1170,19 +1183,6 @@
    "countryCode": "DK",
    "lat": 56.15674,
    "lon": 10.21076
-  },
-  {
-   "name": "Mafalda Tomás",
-   "orcid": "https://orcid.org/0000-0002-1898-4779",
-   "openalex": "https://openalex.org/A5111273314",
-   "works": 2,
-   "lastYear": 2026,
-   "institution": "University of Gothenburg",
-   "city": "Gothenburg",
-   "country": "Sweden",
-   "countryCode": "SE",
-   "lat": 57.70716,
-   "lon": 11.96679
   },
   {
    "name": "Marco Graziano",
@@ -3161,6 +3161,19 @@
    "lon": 54.39696
   },
   {
+   "name": "Daniel Noble",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5138933376",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
+  },
+  {
    "name": "Daniel Palm",
    "orcid": "https://orcid.org/0000-0002-2354-5498",
    "openalex": "https://openalex.org/A5082001992",
@@ -3705,6 +3718,19 @@
    "countryCode": "GB",
    "lat": 51.59982,
    "lon": -1.1248
+  },
+  {
+   "name": "Ella Eklund",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5139800550",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Eloisa Clain",
@@ -5356,6 +5382,19 @@
    "countryCode": "DK",
    "lat": 56.15674,
    "lon": 10.21076
+  },
+  {
+   "name": "Joelle Zürcher",
+   "orcid": null,
+   "openalex": "https://openalex.org/A5154759520",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "John Harold Paterson",
