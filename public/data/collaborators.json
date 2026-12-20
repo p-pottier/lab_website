@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "total": 741,
  "countries": 60,
  "institutions": 275,
@@ -626,6 +626,19 @@
    "lon": 8.55
   },
   {
+   "name": "Alex Berry",
+   "orcid": "https://orcid.org/0009-0008-4477-4012",
+   "openalex": "https://openalex.org/A5138193121",
+   "works": 2,
+   "lastYear": 2026,
+   "institution": "Deakin University",
+   "city": "Burwood",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -37.84978,
+   "lon": 145.11901
+  },
+  {
    "name": "Amanda J. Bretman",
    "orcid": "https://orcid.org/0000-0002-4421-3337",
    "openalex": "https://openalex.org/A5008689070",
@@ -676,19 +689,6 @@
    "countryCode": "GB",
    "lat": 52.62783,
    "lon": 1.29834
-  },
-  {
-   "name": "Berry Alexander",
-   "orcid": "https://orcid.org/0009-0008-4477-4012",
-   "openalex": "https://openalex.org/A5014975883",
-   "works": 2,
-   "lastYear": 2026,
-   "institution": "Deakin University",
-   "city": "Burwood",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -37.84978,
-   "lon": 145.11901
   },
   {
    "name": "Catharina Vendl",
@@ -1432,9 +1432,9 @@
    "lon": -113.46871
   },
   {
-   "name": "Timothy D Clark",
+   "name": "Timothy Darren Clark",
    "orcid": "https://orcid.org/0000-0001-8738-3347",
-   "openalex": "https://openalex.org/A5127553354",
+   "openalex": "https://openalex.org/A5020414923",
    "works": 2,
    "lastYear": 2026,
    "institution": "Deakin University",
@@ -1768,6 +1768,19 @@
    "countryCode": "US",
    "lat": 40.23384094238281,
    "lon": -111.65853118896484
+  },
+  {
+   "name": "Alexandro Autiero",
+   "orcid": "https://orcid.org/0009-0003-7329-8215",
+   "openalex": "https://openalex.org/A5034175932",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
   },
   {
    "name": "Alexandro B. Leverkus",
@@ -2329,19 +2342,6 @@
    "lon": -71.10561
   },
   {
-   "name": "Autiero Alexandro",
-   "orcid": "https://orcid.org/0009-0003-7329-8215",
-   "openalex": "https://openalex.org/A5134342590",
-   "works": 1,
-   "lastYear": 2026,
-   "institution": "University of Gothenburg",
-   "city": "Gothenburg",
-   "country": "Sweden",
-   "countryCode": "SE",
-   "lat": 57.70716,
-   "lon": 11.96679
-  },
-  {
    "name": "Avery L. Russell",
    "orcid": "https://orcid.org/0000-0001-8036-2711",
    "openalex": null,
@@ -2574,6 +2574,19 @@
    "countryCode": null,
    "lat": null,
    "lon": null
+  },
+  {
+   "name": "Brian K. Gallagher",
+   "orcid": "https://orcid.org/0000-0002-9990-8363",
+   "openalex": "https://openalex.org/A5045045854",
+   "works": 1,
+   "lastYear": 2026,
+   "institution": "Concordia University",
+   "city": "Montreal",
+   "country": "Canada",
+   "countryCode": "CA",
+   "lat": 45.50884,
+   "lon": -73.58781
   },
   {
    "name": "Bruno Eleres Soares",
@@ -4316,19 +4329,6 @@
    "countryCode": null,
    "lat": null,
    "lon": null
-  },
-  {
-   "name": "Gallagher B",
-   "orcid": "https://orcid.org/0000-0002-9990-8363",
-   "openalex": "https://openalex.org/A5159807238",
-   "works": 1,
-   "lastYear": 2026,
-   "institution": "Concordia University",
-   "city": "Montreal",
-   "country": "Canada",
-   "countryCode": "CA",
-   "lat": 45.50884,
-   "lon": -73.58781
   },
   {
    "name": "Garth A. Covernton",
@@ -8180,7 +8180,7 @@
   },
   {
    "name": "Robin N. Abbey-Lee",
-   "orcid": "https://orcid.org/0000-0002-8743-2089",
+   "orcid": null,
    "openalex": null,
    "works": 1,
    "lastYear": 2025,
