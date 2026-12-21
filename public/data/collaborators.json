@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "total": 741,
  "countries": 60,
  "institutions": 275,
  "byCountry": {
   "Japan": 8,
   "Poland": 6,
-  "Australia": 118,
+  "Australia": 119,
   "Germany": 37,
-  "Sweden": 35,
+  "Sweden": 37,
   "Canada": 32,
   "France": 14,
   "United Kingdom": 48,
@@ -3179,12 +3179,12 @@
    "openalex": "https://openalex.org/A5138933376",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Australian National University",
+   "city": "Canberra",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -35.28346,
+   "lon": 149.12807
   },
   {
    "name": "Daniel Palm",
@@ -3738,12 +3738,12 @@
    "openalex": "https://openalex.org/A5139800550",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
   },
   {
    "name": "Eloisa Clain",
@@ -5389,12 +5389,12 @@
    "openalex": "https://openalex.org/A5154759520",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
   },
   {
    "name": "John Harold Paterson",
