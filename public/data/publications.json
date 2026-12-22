@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "publications": [
   {
    "id": "10.1038/s41559-026-03117-y",
@@ -1127,6 +1127,47 @@
    "citations": 1,
    "abstract": null,
    "preprintUrl": null,
+   "altmetric": null
+  },
+  {
+   "id": "10.1002/brv.70223",
+   "doi": "10.1002/brv.70223",
+   "title": "Natural developmental temperatures of ectotherms: a systematic map and comparative analysis",
+   "authors": [
+    {
+     "name": "Rebecca S. Raynal",
+     "orcid": "https://orcid.org/0000-0001-6932-2292",
+     "isSelf": false
+    },
+    {
+     "name": "Patrice Pottier",
+     "orcid": "https://orcid.org/0000-0003-2106-6597",
+     "isSelf": true
+    },
+    {
+     "name": "Shinichi Nakagawa",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Lisa E. Schwanz",
+     "orcid": null,
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Rebecca S. Raynal, Patrice Pottier, Shinichi Nakagawa, Lisa E. Schwanz",
+   "journal": "Biological Reviews",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "kind": "article",
+   "isOA": false,
+   "oaUrl": null,
+   "url": "https://doi.org/10.1002/brv.70223",
+   "citations": 1,
+   "abstract": "In ectothermic animals, physiological processes are highly sensitive to environmental temperatures. Developmental temperatures, in particular, have large and long-lasting impacts on ectotherm phenotypes. However, most phenotypic responses are studied in the laboratory, and may not accurately reflect ecological impacts in natural environments. In this study, we provide the first synthesis of natural oviposition site temperatures in wild ectothermic populations by collating and analysing 64 years (1958-2022) of published data. First, we conducted a systematic review to explore the history and trends in the field. Second, we examined how the mean and among-site variation in temperatures varied across latitude, habitats (land/water), and taxonomic groups (arthropods, fish, amphibians, and reptiles). Third, we performed a meta-analysis to investigate the extent to which temperatures of natural oviposition sites influence the phenotypes of newly hatched ectotherms. We found a large taxonomic bias towards reptile model species, with few studies from fishes, amphibians, and arthropods. This bias towards reptile species can be explained by a historical focus on targeted research questions (e.g. temperature-dependent sex determination) and a lag in technological developments required to measure nest temperatures in other taxa (e.g. waterproof miniature dataloggers). We found no evidence for a correlation between mean oviposition site temperatures and latitude, but the temperature variability among oviposition sites within a population increases significantly with latitude. We also found that ectotherms laying eggs in water have a steeper decline in oviposition site temperatures with latitude than those that lay their eggs on land. These findings suggest that mothers select oviposition site temperatures that likely optimise embryonic development regardless of local climate, yet maternal selection behaviour may be less effective for those laying eggs in the water and at higher latitudes. Strikingly, studies quantifying the impacts of natural oviposition site temperatures on hatchling development or hatching success are rare (N = 46 studies) and biased towards a few (N = 19) reptile or arthropod species. However, our meta-analysis revealed small-to-large negative correlations between oviposition site temperatures and incubation duration and hatching success (Zr = -0.580 and -0.076, respectively). This suggests that the widely reported impacts of developmental temperatures on hatchling phenotype described in laboratory studies will translate to impacts in the wild. However, existing taxonomic biases challenge the generalisability of these findings across ectotherms. We provide recommendations and highlight novel technological advances that will help fill knowledge gaps and complement our understanding of the impacts of temperature on wild ectotherms.",
+   "preprintUrl": "https://doi.org/10.32942/x2ws91",
    "altmetric": null
   },
   {
@@ -3317,7 +3358,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1038/s41586-025-08665-0",
    "url": "https://doi.org/10.1038/s41586-025-08665-0",
-   "citations": 143,
+   "citations": 144,
    "abstract": "Amphibians are the most threatened vertebrates, yet their resilience to rising temperatures remains poorly understood1,2. This is primarily because knowledge of thermal tolerance is taxonomically and geographically biased3, compromising global climate vulnerability assessments. Here we used a phylogenetically informed data-imputation approach to predict the heat tolerance of 60% of amphibian species and assessed their vulnerability to daily temperature variations in thermal refugia. We found that 104 out of 5,203 species (2%) are currently exposed to overheating events in shaded terrestrial conditions. Despite accounting for heat-tolerance plasticity, a 4 °C global temperature increase would create a step change in impact severity, pushing 7.5% of species beyond their physiological limits. In the Southern Hemisphere, tropical species encounter disproportionally more overheating events, while non-tropical species are more susceptible in the Northern Hemisphere. These findings challenge evidence for a general latitudinal gradient in overheating risk4-6 and underscore the importance of considering climatic variability in vulnerability assessments. We provide conservative estimates assuming access to cool shaded microenvironments. Thus, the impacts of global warming will probably exceed our projections. Our microclimate-explicit analyses demonstrate that vegetation and water bodies are critical in buffering amphibians during heat waves. Immediate action is needed to preserve and manage these microhabitat features.",
    "preprintUrl": "https://doi.org/10.32942/x2t02t",
    "altmetric": null
@@ -4116,47 +4157,6 @@
    "citations": 2,
    "abstract": "Environmental and individual experiences can result in immediate and persistent changes in behaviour. Often, such effects are also sex-dependent. Intraspecific interactions can be one of the most important environments an individual faces. Such social interactions are expected to affect a suite of behavioural traits and their correlations. Here, we used Drosophila melanogaster and high-throughput automated behavioural phenotyping to determine how social environment (group mixed sex, group single sex, and social isolation) and sex interact to affect basic behaviours (exploration, movement within a y-maze, and habituation to a startle) that likely underlie more complex behaviours such as mate searching and foraging. We show that such behaviours and some behavioural correlations are indeed context- and sex-dependent. Males tended to show greater exploration, while females were more likely to show a habituation response to startle. Males and females from the mixed sex and isolated treatments showed opposite exploratory behaviour in the Y-maze, and social treatment interacted with sex to affect the rate of habituation to a startle. Females also tended to have slightly stronger trait correlations compared to males. These results show that social environment and sex can play a significant role in shaping behaviour in Drosophila melanogaster. Our study provides insights into how the type of social stimulation and sex can interact to affect behaviours that are important in forming critical behaviours related to foraging and mate searching.",
    "preprintUrl": "https://doi.org/10.22541/au.172514069.94507194/v1",
-   "altmetric": null
-  },
-  {
-   "id": "10.32942/x2ws91",
-   "doi": "10.32942/x2ws91",
-   "title": "Natural developmental temperatures of ectotherms: A systematic map and comparative analysis",
-   "authors": [
-    {
-     "name": "Rebecca Raynal",
-     "orcid": "https://orcid.org/0000-0001-6932-2292",
-     "isSelf": false
-    },
-    {
-     "name": "Patrice Pottier",
-     "orcid": "https://orcid.org/0000-0003-2106-6597",
-     "isSelf": true
-    },
-    {
-     "name": "Shinichi Nakagawa",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Lisa Schwanz",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Rebecca Raynal, Patrice Pottier, Shinichi Nakagawa, Lisa Schwanz",
-   "journal": "EcoEvoRxiv",
-   "year": 2025,
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "kind": "preprint",
-   "isOA": true,
-   "oaUrl": "https://ecoevorxiv.org/repository/object/10079/download/18666/",
-   "url": "https://doi.org/10.32942/x2ws91",
-   "citations": 1,
-   "abstract": "In ectothermic animals, physiological processes are highly sensitive to environmental temperatures. Developmental temperatures, in particular, have large and long-lasting impacts on ectotherm phenotypes. However, most phenotypic responses are studied in the laboratory, and may not accurately reflect ecological impacts in natural environments. In this study, we provide the first synthesis of natural oviposition site temperatures in wild ectothermic populations by collating and analysing 64 years (1958-2022) of published data. First, we conducted a systematic review to explore the history and trends in the field. Second, we examined how the mean and among-site variation in temperatures varied across latitude, habitats (land/water), and taxonomic groups (arthropods, fish, amphibians, and reptiles). Third, we performed a meta-analysis to investigate the extent to which temperatures of natural oviposition sites influence the phenotypes of newly hatched ectotherms. We found a large taxonomic bias towards reptile model species, with few studies from fishes, amphibians, and arthropods. This bias towards reptile species can be explained by a historical focus on targeted research questions (e.g. temperature-dependent sex determination) and a lag in technological developments required to measure nest temperatures in other taxa (e.g. waterproof miniature dataloggers). We found no evidence for a correlation between mean oviposition site temperatures and latitude, but the temperature variability among oviposition sites within a population increases significantly with latitude. We also found that ectotherms laying eggs in water have a steeper decline in oviposition site temperatures with latitude than those that lay their eggs on land. These findings suggest that mothers select oviposition site temperatures that likely optimise embryonic development regardless of local climate, yet maternal selection behaviour may be less effective for those laying eggs in the water and at higher latitudes. Strikingly, studies quantifying the impacts of natural oviposition site temperatures on hatchling development or hatching success are rare (N = 46 studies) and biased towards a few (N = 19) reptile or arthropod species. However, our meta-analysis revealed small-to-large negative correlations between oviposition site temperatures and incubation duration and hatching success (Zr = -0.580 and -0.076, respectively). This suggests that the widely reported impacts of developmental temperatures on hatchling phenotype described in laboratory studies will translate to impacts in the wild. However, existing taxonomic biases challenge the generalisability of these findings across ectotherms. We provide recommendations and highlight novel technological advances that will help fill knowledge gaps and complement our understanding of the impacts of temperature on wild ectotherms.",
-   "preprintUrl": null,
    "altmetric": null
   },
   {
@@ -5932,7 +5932,7 @@
    "isOA": true,
    "oaUrl": "https://doi.org/10.1038/s41467-022-32953-2",
    "url": "https://doi.org/10.1038/s41467-022-32953-2",
-   "citations": 177,
+   "citations": 178,
    "abstract": "Extreme temperature events are increasing in frequency and intensity due to climate change. Such events threaten insects, including pollinators, pests and disease vectors. Insect critical thermal limits can be enhanced through acclimation, yet evidence that plasticity aids survival at extreme temperatures is limited. Here, using meta-analyses across 1374 effect sizes, 74 studies and 102 species, we show that thermal limit plasticity is pervasive but generally weak: per 1 °C rise in acclimation temperature, critical thermal maximum increases by 0.09 °C; and per 1 °C decline, critical thermal minimum decreases by 0.15 °C. Moreover, small but significant publication bias suggests that the magnitude of plasticity is marginally overestimated. We find juvenile insects are more plastic than adults, highlighting that physiological responses of insects vary through ontogeny. Overall, we show critical thermal limit plasticity is likely of limited benefit to insects during extreme climatic events, yet we need more studies in under-represented taxa and geographic regions.",
    "preprintUrl": null,
    "altmetric": null

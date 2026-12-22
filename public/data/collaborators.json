@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "total": 741,
  "countries": 60,
  "institutions": 275,
  "byCountry": {
   "Japan": 8,
   "Poland": 6,
-  "Australia": 119,
+  "Australia": 118,
   "Germany": 37,
   "Sweden": 37,
   "Canada": 32,
@@ -539,7 +539,7 @@
    "orcid": "https://orcid.org/0000-0001-5864-7112",
    "openalex": "https://openalex.org/A5013179590",
    "works": 3,
-   "lastYear": 2025,
+   "lastYear": 2026,
    "institution": "UNSW Sydney",
    "city": "Sydney",
    "country": "Australia",
@@ -626,7 +626,7 @@
    "lon": 8.55
   },
   {
-   "name": "Alex Berry",
+   "name": "Alex A. Berry",
    "orcid": "https://orcid.org/0009-0008-4477-4012",
    "openalex": "https://openalex.org/A5138193121",
    "works": 2,
@@ -7490,7 +7490,7 @@
    "lon": null
   },
   {
-   "name": "Nussaïbah B. Raja",
+   "name": "Nussaïbah Begum Raja",
    "orcid": "https://orcid.org/0000-0002-0000-3944",
    "openalex": "https://openalex.org/A5003814650",
    "works": 1,
@@ -8064,15 +8064,15 @@
   {
    "name": "Rebecca S. Raynal",
    "orcid": "https://orcid.org/0000-0001-6932-2292",
-   "openalex": "https://openalex.org/A5015408851",
+   "openalex": null,
    "works": 1,
-   "lastYear": 2025,
-   "institution": "UNSW Sydney",
-   "city": "Sydney",
-   "country": "Australia",
-   "countryCode": "AU",
-   "lat": -33.86785,
-   "lon": 151.20732
+   "lastYear": 2026,
+   "institution": null,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "lat": null,
+   "lon": null
   },
   {
    "name": "Regan I. Early",
