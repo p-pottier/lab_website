@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "total": 741,
  "countries": 60,
  "institutions": 275,
  "byCountry": {
   "Japan": 8,
   "Poland": 6,
-  "Australia": 118,
+  "Australia": 119,
   "Germany": 37,
   "Sweden": 37,
   "Canada": 32,
@@ -1796,7 +1796,7 @@
    "lon": -3.60667
   },
   {
-   "name": "Alexis Garretson",
+   "name": "Alexis C. Garretson",
    "orcid": "https://orcid.org/0000-0002-7260-0131",
    "openalex": "https://openalex.org/A5037072799",
    "works": 1,
@@ -8064,15 +8064,15 @@
   {
    "name": "Rebecca S. Raynal",
    "orcid": "https://orcid.org/0000-0001-6932-2292",
-   "openalex": null,
+   "openalex": "https://openalex.org/A5015408851",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "UNSW Sydney",
+   "city": "Sydney",
+   "country": "Australia",
+   "countryCode": "AU",
+   "lat": -33.86785,
+   "lon": 151.20732
   },
   {
    "name": "Regan I. Early",

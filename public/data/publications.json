@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "publications": [
   {
    "id": "10.1038/s41559-026-03117-y",
@@ -973,6 +973,47 @@
    "altmetric": null
   },
   {
+   "id": "10.1002/brv.70223",
+   "doi": "10.1002/brv.70223",
+   "title": "Natural developmental temperatures of ectotherms: a systematic map and comparative analysis",
+   "authors": [
+    {
+     "name": "Rebecca S. Raynal",
+     "orcid": "https://orcid.org/0000-0001-6932-2292",
+     "isSelf": false
+    },
+    {
+     "name": "Patrice Pottier",
+     "orcid": "https://orcid.org/0000-0003-2106-6597",
+     "isSelf": true
+    },
+    {
+     "name": "Shinichi Nakagawa",
+     "orcid": null,
+     "isSelf": false
+    },
+    {
+     "name": "Lisa E. Schwanz",
+     "orcid": null,
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Rebecca S. Raynal, Patrice Pottier, Shinichi Nakagawa, Lisa E. Schwanz",
+   "journal": "Biological Reviews",
+   "year": 2026,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/brv.70223",
+   "url": "https://doi.org/10.1002/brv.70223",
+   "citations": 1,
+   "abstract": "In ectothermic animals, physiological processes are highly sensitive to environmental temperatures. Developmental temperatures, in particular, have large and long-lasting impacts on ectotherm phenotypes. Variation in developmental temperatures is likely to drive the evolution of thermal tolerance, affect population recruitment, and shape parental behaviours to reduce exposure to stressful temperatures. However, most phenotypic responses to temperature are studied in the laboratory and may not accurately reflect ecological impacts in natural environments. In this study, we provide the first synthesis of natural oviposition site temperatures in wild ectothermic populations by collating and analysing 64 years (1958-2022) of published data. First, we conducted a systematic review to explore the history and trends in the field. Second, we examined how population mean and among-site variation in temperatures varied across latitude, habitats (land/water), and taxonomic groups (arthropods, fish, amphibians, and reptiles). Third, we performed a meta-analysis to investigate the extent to which temperatures of natural oviposition sites influence the phenotypes of newly hatched ectotherms. We found a large taxonomic bias towards reptile model species, with few studies from fish, amphibians, and arthropods. This bias towards reptile species can be explained by a historical focus on targeted research questions (e.g. temperature-dependent sex determination) and a lag in technological developments required to measure oviposition site temperatures in other taxa (e.g. waterproof miniature dataloggers). In our macroecological analysis, we found no evidence for an overall correlation between population mean oviposition site temperatures and latitude, but the temperature variability among oviposition sites within a population increases significantly with latitude. We also found that frogs and ectotherms laying eggs in water have a steeper decline in oviposition site temperatures with latitude than other taxa and those that lay their eggs on land. These findings suggest that mothers select oviposition site temperatures that likely optimise embryonic development regardless of local climate, yet maternal selection behaviour may be less effective for populations at higher latitudes. Of note, studies quantifying the impacts of natural oviposition site temperatures on hatchling development or hatching success are rare (N = 46 studies) and biased towards a few (N = 19) reptile or amphibian species. However, our meta-analysis revealed small-to-large negative correlations between oviposition site temperatures and incubation duration and hatching success (Fisher's z-transformed correlation coefficient, Zr = -0.580 and -0.076, respectively). This suggests that the widely reported impacts of developmental temperatures on hatchling phenotype described in laboratory studies will translate to impacts in the wild. However, existing taxonomic biases challenge the generalisability of these findings across ectotherms. In addition, the lack of reported data on thermal fluctuations within oviposition sites prevents closer examination of the role that thermal extremes play in shaping offspring outcomes across taxa and geography. We provide recommendations and highlight novel technological advances that will help fill knowledge gaps and complement our understanding of the impacts of temperature on wild ectotherms.",
+   "preprintUrl": "https://doi.org/10.32942/x2ws91",
+   "altmetric": null
+  },
+  {
    "id": "10.1111/1365-2656.70332",
    "doi": "10.1111/1365-2656.70332",
    "title": "Limited capacity for rapid acclimation to marine heatwaves in coastal invertebrates",
@@ -1127,47 +1168,6 @@
    "citations": 1,
    "abstract": null,
    "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.1002/brv.70223",
-   "doi": "10.1002/brv.70223",
-   "title": "Natural developmental temperatures of ectotherms: a systematic map and comparative analysis",
-   "authors": [
-    {
-     "name": "Rebecca S. Raynal",
-     "orcid": "https://orcid.org/0000-0001-6932-2292",
-     "isSelf": false
-    },
-    {
-     "name": "Patrice Pottier",
-     "orcid": "https://orcid.org/0000-0003-2106-6597",
-     "isSelf": true
-    },
-    {
-     "name": "Shinichi Nakagawa",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Lisa E. Schwanz",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Rebecca S. Raynal, Patrice Pottier, Shinichi Nakagawa, Lisa E. Schwanz",
-   "journal": "Biological Reviews",
-   "year": 2026,
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "kind": "article",
-   "isOA": false,
-   "oaUrl": null,
-   "url": "https://doi.org/10.1002/brv.70223",
-   "citations": 1,
-   "abstract": "In ectothermic animals, physiological processes are highly sensitive to environmental temperatures. Developmental temperatures, in particular, have large and long-lasting impacts on ectotherm phenotypes. However, most phenotypic responses are studied in the laboratory, and may not accurately reflect ecological impacts in natural environments. In this study, we provide the first synthesis of natural oviposition site temperatures in wild ectothermic populations by collating and analysing 64 years (1958-2022) of published data. First, we conducted a systematic review to explore the history and trends in the field. Second, we examined how the mean and among-site variation in temperatures varied across latitude, habitats (land/water), and taxonomic groups (arthropods, fish, amphibians, and reptiles). Third, we performed a meta-analysis to investigate the extent to which temperatures of natural oviposition sites influence the phenotypes of newly hatched ectotherms. We found a large taxonomic bias towards reptile model species, with few studies from fishes, amphibians, and arthropods. This bias towards reptile species can be explained by a historical focus on targeted research questions (e.g. temperature-dependent sex determination) and a lag in technological developments required to measure nest temperatures in other taxa (e.g. waterproof miniature dataloggers). We found no evidence for a correlation between mean oviposition site temperatures and latitude, but the temperature variability among oviposition sites within a population increases significantly with latitude. We also found that ectotherms laying eggs in water have a steeper decline in oviposition site temperatures with latitude than those that lay their eggs on land. These findings suggest that mothers select oviposition site temperatures that likely optimise embryonic development regardless of local climate, yet maternal selection behaviour may be less effective for those laying eggs in the water and at higher latitudes. Strikingly, studies quantifying the impacts of natural oviposition site temperatures on hatchling development or hatching success are rare (N = 46 studies) and biased towards a few (N = 19) reptile or arthropod species. However, our meta-analysis revealed small-to-large negative correlations between oviposition site temperatures and incubation duration and hatching success (Zr = -0.580 and -0.076, respectively). This suggests that the widely reported impacts of developmental temperatures on hatchling phenotype described in laboratory studies will translate to impacts in the wild. However, existing taxonomic biases challenge the generalisability of these findings across ectotherms. We provide recommendations and highlight novel technological advances that will help fill knowledge gaps and complement our understanding of the impacts of temperature on wild ectotherms.",
-   "preprintUrl": "https://doi.org/10.32942/x2ws91",
    "altmetric": null
   },
   {
@@ -4567,7 +4567,7 @@
    "isOA": true,
    "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210X.14270",
    "url": "https://doi.org/10.1111/2041-210x.14270",
-   "citations": 75,
+   "citations": 76,
    "abstract": "Increasing attention has been drawn to the misuse of statistical methods over recent years, with particular concern about the prevalence of practices such as poor experimental design, cherry picking and inadequate reporting. These failures are largely unintentional and no more common in ecology than in other scientific disciplines, with many of them easily remedied given the right guidance. Originating from a discussion at the 2020 International Statistical Ecology Conference, we show how ecologists can build their research following four guiding principles for impactful statistical research practices: (1) define a focussed research question, then plan sampling and analysis to answer it; (2) develop a model that accounts for the distribution and dependence of your data; (3) emphasise effect sizes to replace statistical significance with ecological relevance; and (4) report your methods and findings in sufficient detail so that your research is valid and reproducible. These principles provide a framework for experimental design and reporting that guards against unsound practices. Starting with a well‐defined research question allows researchers to create an efficient study to answer it, and guards against poor research practices that lead to poor estimation of the direction, magnitude, and uncertainty of ecological relationships, and to poor replicability. Correct and appropriate statistical models give sound conclusions. Good reporting practices and a focus on ecological relevance make results impactful and replicable. Illustrated with two examples—an experiment to study the impact of disturbance on upland wetlands, and an observational study on blue tit colouring—this paper explains the rationale for the selection and use of effective statistical practices and provides practical guidance for ecologists seeking to improve their use of statistical methods.",
    "preprintUrl": "https://doi.org/10.48550/arxiv.2302.01528",
    "altmetric": null
