@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "total": 741,
+ "updated": "2026-12-24",
+ "total": 740,
  "countries": 60,
  "institutions": 275,
  "byCountry": {
@@ -8,8 +8,8 @@
   "Poland": 6,
   "Australia": 119,
   "Germany": 37,
-  "Sweden": 37,
-  "Canada": 32,
+  "Sweden": 41,
+  "Canada": 33,
   "France": 14,
   "United Kingdom": 48,
   "Mexico": 5,
@@ -26,7 +26,7 @@
   "Hungary": 2,
   "Spain": 6,
   "Denmark": 3,
-  "Norway": 6,
+  "Norway": 7,
   "Netherlands": 3,
   "Czechia": 3,
   "Iran": 4,
@@ -2880,12 +2880,12 @@
    "openalex": "https://openalex.org/A5005822412",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Trent University",
+   "city": "Peterborough",
+   "country": "Canada",
+   "countryCode": "CA",
+   "lat": 44.30012,
+   "lon": -78.31623
   },
   {
    "name": "Christina Prokopenko",
@@ -3647,12 +3647,12 @@
    "openalex": "https://openalex.org/A5016245321",
    "works": 1,
    "lastYear": 2026,
-   "institution": "Trent University",
-   "city": "Peterborough",
-   "country": "Canada",
-   "countryCode": "CA",
-   "lat": 44.30012,
-   "lon": -78.31623
+   "institution": "Swedish University of Agricultural Sciences",
+   "city": "Uppsala",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 59.85882,
+   "lon": 17.63889
   },
   {
    "name": "Ekaterina N. Ovsyanikova",
@@ -3666,19 +3666,6 @@
    "countryCode": "AU",
    "lat": -27.46794,
    "lon": 153.02809
-  },
-  {
-   "name": "Elena Tamarit-Castro",
-   "orcid": null,
-   "openalex": null,
-   "works": 1,
-   "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
   },
   {
    "name": "Elia Guariento",
@@ -5181,12 +5168,12 @@
    "openalex": "https://openalex.org/A5055070112",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Trent University",
+   "city": "Peterborough",
+   "country": "Canada",
+   "countryCode": "CA",
+   "lat": 44.30012,
+   "lon": -78.31623
   },
   {
    "name": "Jeremy M. Cohen",
@@ -5558,12 +5545,12 @@
    "openalex": "https://openalex.org/A5065886539",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Swedish University of Agricultural Sciences",
+   "city": "Uppsala",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 59.85882,
+   "lon": 17.63889
   },
   {
    "name": "Josh Nightingale",
@@ -6143,12 +6130,12 @@
    "openalex": "https://openalex.org/A5117576546",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
   },
   {
    "name": "Leonardo Dapporto",
@@ -8054,12 +8041,12 @@
    "openalex": "https://openalex.org/A5041960060",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "Norwegian University of Science and Technology",
+   "city": "Trondheim",
+   "country": "Norway",
+   "countryCode": "NO",
+   "lat": 63.43049,
+   "lon": 10.39506
   },
   {
    "name": "Rebecca S. Raynal",
@@ -9610,16 +9597,16 @@
   },
   {
    "name": "Zacharia Zouhair",
-   "orcid": null,
+   "orcid": "https://orcid.org/0009-0006-6656-1312",
    "openalex": "https://openalex.org/A5151731812",
    "works": 1,
    "lastYear": 2026,
-   "institution": null,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "lat": null,
-   "lon": null
+   "institution": "University of Gothenburg",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "countryCode": "SE",
+   "lat": 57.70716,
+   "lon": 11.96679
   },
   {
    "name": "Zaira Valentina Zizzari",

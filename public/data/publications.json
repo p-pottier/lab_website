@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "publications": [
   {
    "id": "10.1038/s41559-026-03117-y",
@@ -1171,6 +1171,167 @@
    "altmetric": null
   },
   {
+   "id": "10.1093/conphys/coag105",
+   "doi": "10.1093/conphys/coag105",
+   "title": "Does tolerance to fast warming predict tolerance to slow warming in fishes?",
+   "authors": [
+    {
+     "name": "Emily R Lechner",
+     "orcid": "https://orcid.org/0009-0006-1979-3436",
+     "isSelf": false
+    },
+    {
+     "name": "Erin M C Stewart",
+     "orcid": "https://orcid.org/0000-0002-9948-3481",
+     "isSelf": false
+    },
+    {
+     "name": "Alex A Berry",
+     "orcid": "https://orcid.org/0009-0008-4477-4012",
+     "isSelf": false
+    },
+    {
+     "name": "Christian J Bihun",
+     "orcid": "https://orcid.org/0000-0002-3992-6236",
+     "isSelf": false
+    },
+    {
+     "name": "Sandra A Binning",
+     "orcid": "https://orcid.org/0000-0002-2804-9979",
+     "isSelf": false
+    },
+    {
+     "name": "Tamzin A Blewett",
+     "orcid": "https://orcid.org/0000-0001-6834-1571",
+     "isSelf": false
+    },
+    {
+     "name": "Ivan G Cadonic",
+     "orcid": "https://orcid.org/0000-0001-9897-2737",
+     "isSelf": false
+    },
+    {
+     "name": "Timothy D Clark",
+     "orcid": "https://orcid.org/0000-0001-8738-3347",
+     "isSelf": false
+    },
+    {
+     "name": "Zara-Louise Cowan",
+     "orcid": "https://orcid.org/0000-0002-3862-7111",
+     "isSelf": false
+    },
+    {
+     "name": "Jeremy De Bonville",
+     "orcid": "https://orcid.org/0000-0002-6072-1833",
+     "isSelf": false
+    },
+    {
+     "name": "Rasmus Ern",
+     "orcid": "https://orcid.org/0000-0002-4202-476X",
+     "isSelf": false
+    },
+    {
+     "name": "Maryane Gradito",
+     "orcid": "https://orcid.org/0009-0004-6609-0229",
+     "isSelf": false
+    },
+    {
+     "name": "Leon Green",
+     "orcid": "https://orcid.org/0000-0002-3328-3655",
+     "isSelf": false
+    },
+    {
+     "name": "Elizabeth C Hoots",
+     "orcid": "https://orcid.org/0000-0001-5698-1395",
+     "isSelf": false
+    },
+    {
+     "name": "Luis L Kuchenmüller",
+     "orcid": "https://orcid.org/0000-0003-1850-5341",
+     "isSelf": false
+    },
+    {
+     "name": "Vincent Mélançon",
+     "orcid": "https://orcid.org/0000-0001-6831-0871",
+     "isSelf": false
+    },
+    {
+     "name": "Moa Metz",
+     "orcid": "https://orcid.org/0009-0002-4397-3948",
+     "isSelf": false
+    },
+    {
+     "name": "Leon Pfeufer",
+     "orcid": "https://orcid.org/0009-0008-6924-2602",
+     "isSelf": false
+    },
+    {
+     "name": "Patrice Pottier",
+     "orcid": "https://orcid.org/0000-0003-2106-6597",
+     "isSelf": true
+    },
+    {
+     "name": "Graham D Raby",
+     "orcid": "https://orcid.org/0000-0002-0549-4017",
+     "isSelf": false
+    },
+    {
+     "name": "Dominique G Roche",
+     "orcid": "https://orcid.org/0000-0002-3326-864X",
+     "isSelf": false
+    },
+    {
+     "name": "Josefin Sundin",
+     "orcid": "https://orcid.org/0000-0003-1853-4046",
+     "isSelf": false
+    },
+    {
+     "name": "Elena Tamarit-Castro",
+     "orcid": "https://orcid.org/0000-0003-4391-1480",
+     "isSelf": false
+    },
+    {
+     "name": "Mafalda Tomás",
+     "orcid": "https://orcid.org/0000-0002-1898-4779",
+     "isSelf": false
+    },
+    {
+     "name": "Juliane Vigneault",
+     "orcid": "https://orcid.org/0009-0000-0968-0119",
+     "isSelf": false
+    },
+    {
+     "name": "Zacharia Zouhair",
+     "orcid": "https://orcid.org/0009-0006-6656-1312",
+     "isSelf": false
+    },
+    {
+     "name": "Eirik R Åsheim",
+     "orcid": "https://orcid.org/0000-0002-8171-9732",
+     "isSelf": false
+    },
+    {
+     "name": "Fredrik Jutfelt",
+     "orcid": "https://orcid.org/0000-0001-9838-3991",
+     "isSelf": false
+    }
+   ],
+   "authorLine": "Emily R Lechner, Erin M C Stewart, Alex A Berry, Christian J Bihun, Sandra A Binning, Tamzin A Blewett, Ivan G Cadonic, Timothy D Clark, Zara-Louise Cowan, Jeremy De Bonville, Rasmus Ern, Maryane Gradito, Leon Green, Elizabeth C Hoots, Luis L Kuchenmüller, Vincent Mélançon, Moa Metz, Leon Pfeufer, Patrice Pottier, Graham D Raby, Dominique G Roche, Josefin Sundin, Elena Tamarit-Castro, Mafalda Tomás, Juliane Vigneault, Zacharia Zouhair, Eirik R Åsheim, Fredrik Jutfelt",
+   "journal": "Conservation Physiology",
+   "year": 2026,
+   "volume": "14",
+   "issue": "1",
+   "pages": "coag105",
+   "kind": "article",
+   "isOA": true,
+   "oaUrl": "https://doi.org/10.1093/conphys/coag105",
+   "url": "https://doi.org/10.1093/conphys/coag105",
+   "citations": 0,
+   "abstract": "Critical thermal maximum (CTmax) is widely used to quantify upper thermal limits in fishes, but its ecological relevance has been questioned because standard protocols use fast warming rates (0.3°C min−1; 18°C h−1) that rarely occur in nature, where thermal stress more typically unfolds over hours to days. Whether CTmax under fast warming predicts warming tolerance to slower, ecologically realistic warming remains a critical question for climate risk assessments and mechanistic species distribution models. Here, we measured thermal tolerance under fast (0.3°C min−1) and slow (1°C h−1) warming in the same individuals across seven temperate fish species. This paired design allowed us to estimate individual-level correlations between fast and slow warming tolerance and assess how this relationship varied among species. We observed substantial interspecific variation in the direction of the fast–slow warming tolerance relationship. Slow CTmax was higher than fast CTmax in three-spined stickleback, lesser pipefish, corkwing wrasse and European eel, while the opposite was true for European plaice, bluegill sunfish and Atlantic cod. Fast and slow CTmax were only weakly correlated at the individual level, and significant correlations were only detected in two of seven species. However, at the species level, fast and slow CTmax were significantly correlated (R2 marginal = 0.873; between-species slope = 1.157). Standard fast-warming CTmax does not consistently predict individual thermal tolerance under slower, more ecologically realistic warming rates and its usage may overlook biologically meaningful species-specific differences in thermal vulnerability. Fast-warming CTmax should be interpreted with caution in the context of ecological forecasting and climate risk assessments as it can overestimate upper thermal tolerance and should be used at the appropriate biological scale. For conservation, relying on fast-warming CTmax alone could misrepresent species vulnerability to heatwaves and so may misdirect management and protection priorities.",
+   "preprintUrl": null,
+   "altmetric": null
+  },
+  {
    "id": "10.1098/rsbl.2026.0487",
    "doi": "10.1098/rsbl.2026.0487",
    "title": "Lake heatwaves are associated with deeper swimming depths in Atlantic salmon",
@@ -1501,167 +1662,6 @@
    "url": "https://doi.org/10.32942/x2509k",
    "citations": 0,
    "abstract": "Climate change poses a growing threat to bees, which provide essential pollination services in natural and agricultural ecosystems. Although the critical thermal maximum (CTmax) is widely used to assess the vulnerability of pollinators to climate change, we lack a comprehensive understanding of the factors shaping heat tolerance across bee species globally. We conducted a systematic review and meta-analysis of experimental CTmax measurements, extracting 339 effect sizes from 35 studies spanning 198 bee species. Across all moderator variables tested, we found that only three variables were significantly associated with variation in heat tolerance: nesting behaviour, climate zone, and ramping rate. On average, the CTmax of below-ground nesting bees was 1.3oC lower than that of above-ground nesters. This difference was most pronounced in solitary species and weaker in eusocial species, which may benefit from colony-level behavioural thermoregulation. Tropical species had slightly lower CTmax than temperate species, while species distributed across both tropical and temperate regions had the highest thermal tolerance. We also found that CTmax increased strongly with ramping rate, consistent with predictions of heat injury accumulation during dynamic assays. However, sex, body size, and five other methodological factors were not significantly associated with variation in CTmax, which may reflect species-specific responses differing in direction and magnitude, obscuring any overall pattern. We also found that variation in heat tolerance is strongly phylogenetically structured (43% of explained heterogeneity), suggesting that evolutionary adaptation to historical environmental conditions has shaped present-day thermal limits. Our synthesis identified substantial geographic and taxonomic biases, highlighting key priorities for future experimental research. By identifying important ecological drivers of heat tolerance evolution, our study provides a foundation for predicting bee heat tolerance and potential vulnerability to climate change.",
-   "preprintUrl": null,
-   "altmetric": null
-  },
-  {
-   "id": "10.32942/x2x11q",
-   "doi": "10.32942/x2x11q",
-   "title": "Does tolerance to fast warming predict tolerance to slow warming in fishes?",
-   "authors": [
-    {
-     "name": "Emily Lechner",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Erin Stewart",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Alex Berry",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Christian Bihun",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Sandra Ann Binning",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Tamzin Blewett",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Ivan Cadonic",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Timothy Clark",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Zara-Louise Cowan",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Jeremy De Bonville",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Rasmus Ern",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Maryane Gradito",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Leon Green",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Elizabeth Hoots",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Luis Kuchenmüller",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Vincent Mélançon",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Moa Metz",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Leon Pfeufer",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Patrice Pottier",
-     "orcid": null,
-     "isSelf": true
-    },
-    {
-     "name": "Graham Raby",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Dominique Roche",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Josefin Sundin",
-     "orcid": "https://orcid.org/0000-0003-1853-4046",
-     "isSelf": false
-    },
-    {
-     "name": "Elena Tamarit-Castro",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Mafalda Tomás",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Juliane Vigneault",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Zacharia Zouhair",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Eirik Åsheim",
-     "orcid": null,
-     "isSelf": false
-    },
-    {
-     "name": "Fredrik Jutfelt",
-     "orcid": null,
-     "isSelf": false
-    }
-   ],
-   "authorLine": "Emily Lechner, Erin Stewart, Alex Berry, Christian Bihun, Sandra Ann Binning, Tamzin Blewett, Ivan Cadonic, Timothy Clark, Zara-Louise Cowan, Jeremy De Bonville, Rasmus Ern, Maryane Gradito, Leon Green, Elizabeth Hoots, Luis Kuchenmüller, Vincent Mélançon, Moa Metz, Leon Pfeufer, Patrice Pottier, Graham Raby, Dominique Roche, Josefin Sundin, Elena Tamarit-Castro, Mafalda Tomás, Juliane Vigneault, Zacharia Zouhair, Eirik Åsheim, Fredrik Jutfelt",
-   "journal": "EcoEvoRxiv",
-   "year": 2026,
-   "volume": null,
-   "issue": null,
-   "pages": null,
-   "kind": "preprint",
-   "isOA": true,
-   "oaUrl": "https://ecoevorxiv.org/repository/object/15023/download/26095/",
-   "url": "https://doi.org/10.32942/x2x11q",
-   "citations": 0,
-   "abstract": "1. Critical thermal maximum (CTmax) is widely used to quantify upper thermal limits in fishes, but its ecological relevance has been questioned because standard protocols use fast warming rates (0.3°C min-¹; 18°C h-¹) that rarely occur in nature, where thermal stress more typically unfolds over hours to days. Whether CTmax under fast warming predicts warming tolerance to slower, ecologically realistic warming remains a critical question for climate risk assessments and mechanistic species distribution models. 2. We measured thermal tolerance under fast (0.3°C min-¹) and slow (1°C h-¹) warming in the same individuals across seven temperate fish species. This paired design allowed us to estimate individual-level correlations between fast and slow warming tolerance and assess how this relationship varied among species. 3. We observed substantial interspecific variation in the direction of the fast–slow warming tolerance relationship. Slow CTmax was higher than fast CTmax in three-spined stickleback, lesser pipefish, corkwing wrasse, and European eel, while the opposite was true for European plaice, bluegill sunfish, and Atlantic cod. 4. Fast and slow CTmax were only weakly correlated at the individual level, and significant correlations were only detected in two of seven species. However, at the species level, fast and slow CTmax was significantly correlated (R² marginal = 0.873; between-species slope = 1.157). 5. Standard fast-warming CTmax does not consistently predict individual thermal tolerance under slower, more ecologically realistic warming rates and its usage may overlook biologically meaningful species-specific differences in thermal vulnerability. Fast-warming CTmax should be interpreted with caution in the context of ecological forecasting and climate risk assessments as it can over-estimate upper thermal tolerance and should be used at the appropriate biological scale.",
    "preprintUrl": null,
    "altmetric": null
   },
@@ -3287,7 +3287,7 @@
    "isOA": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1186/s12915-024-02101-x.pdf",
    "url": "https://doi.org/10.1186/s12915-024-02101-x",
-   "citations": 161,
+   "citations": 162,
    "abstract": "Although variation in effect sizes and predicted values among studies of similar phenomena is inevitable, such variation far exceeds what might be produced by sampling error alone. One possible explanation for variation among results is differences among researchers in the decisions they make regarding statistical analyses. A growing array of studies has explored this analytical variability in different fields and has found substantial variability among results despite analysts having the same data and research question. Many of these studies have been in the social sciences, but one small \"many analyst\" study found similar variability in ecology. We expanded the scope of this prior work by implementing a large-scale empirical exploration of the variation in effect sizes and model predictions generated by the analytical decisions of different researchers in ecology and evolutionary biology. We used two unpublished datasets, one from evolutionary ecology (blue tit, Cyanistes caeruleus, to compare sibling number and nestling growth) and one from conservation ecology (Eucalyptus, to compare grass cover and tree seedling recruitment). The project leaders recruited 174 analyst teams, comprising 246 analysts, to investigate the answers to prespecified research questions. Analyses conducted by these teams yielded 141 usable effects (compatible with our meta-analyses and with all necessary information provided) for the blue tit dataset, and 85 usable effects for the Eucalyptus dataset. We found substantial heterogeneity among results for both datasets, although the patterns of variation differed between them. For the blue tit analyses, the average effect was convincingly negative, with less growth for nestlings living with more siblings, but there was near continuous variation in effect size from large negative effects to effects near zero, and even effects crossing the traditional threshold of statistical significance in the opposite direction. In contrast, the average relationship between grass cover and Eucalyptus seedling number was only slightly negative and not convincingly different from zero, and most effects ranged from weakly negative to weakly positive, with about a third of effects crossing the traditional threshold of significance in one direction or the other. However, there were also several striking outliers in the Eucalyptus dataset, with effects far from zero. For both datasets, we found substantial variation in the variable selection and random effects structures among analyses, as well as in the ratings of the analytical methods by peer reviewers, but we found no strong relationship between any of these and deviation from the meta-analytic mean. In other words, analyses with results that were far from the mean were no more or less likely to have dissimilar variable sets, use random effects in their models, or receive poor peer reviews than those analyses that found results that were close to the mean. The existence of substantial variability among analysis outcomes raises important questions about how ecologists and evolutionary biologists should interpret published results, and how they should conduct analyses in the future.",
    "preprintUrl": null,
    "altmetric": null
@@ -6420,7 +6420,7 @@
    "isOA": true,
    "oaUrl": "https://osf.io/x9y6h",
    "url": "https://doi.org/10.1111/1365-2435.13899",
-   "citations": 84,
+   "citations": 85,
    "abstract": "Climate change is putting the fate of ectothermic animals at stake because their body temperature closely tracks environmental temperatures. The ability to adjust thermal limits and preference through acclimation (i.e. acclimation capacity) may compensate for temperature changes. However, although necessary for forecasting the future of ectotherms in a changing climate, knowledge on the factors modulating these plastic responses is fragmentary. For instance, the influence of an animal's sex in driving acclimation capacity has been underappreciated. Here, we present the first systematic review and meta‐analysis on sex differences in thermal acclimation capacity. Using 239 effect sizes from 37 studies and 44 species, we revealed that males and females did not differ significantly in their overall capacity to acclimate their thermal limits and preference. However, in some instances, females expressed significantly greater plastic responses than males. In wild animals, females had a greater heat tolerance plasticity than males. In addition, females had a greater cold tolerance plasticity in terrestrial habitats, but the strength and direction of this sexual dimorphism was associated with the duration of acclimation. We also found a negative correlation between body mass and plasticity. Finally, we demonstrated that the capacity for each sex to adjust their thermal tolerance and preference was remarkably limited. It is important to acknowledge that the above effects were weak and heterogeneous. Hence, in the species we investigated, minor differences in acclimation capacity may not translate into major ecological mismatch between sexes with climate change. Our systematic review also revealed that over 75% of the studies we identified either did not report or confounded the sex of the animals. This under‐reporting may cause to overlook ecologically relevant sex differences in plasticity in ectothermic taxa. We stress the need for further research on sex‐based responses to temperatures. Our synthesis provides additional evidence that the capacity for ectotherms to acclimate to temperatures is limited, and likely insufficient to compensate for the impacts of climate change. A free Plain Language Summary can be found within the Supporting Information of this article.",
    "preprintUrl": null,
    "altmetric": null
